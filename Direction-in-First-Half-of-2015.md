@@ -13,6 +13,7 @@ Ready to Deployment
 
 * AJAX通信の非同期化（Ver.6への目標）
 * INTER-Mediator本体のCSP（Content Security Policy）対応
+* 書式を指定して表示する手法の改良、およびその編集結果の更新処理の適正化
 * 有償オンラインコースの改定（Ver.5.0ベース）
 
 加えて、従来通り、以下の方針をふまえて、INTER-Mediatorの利用価値の向上に力を注ぎます。
@@ -32,6 +33,7 @@ We are going to do the next action plans in the next half year.
 
 * Asynchronize the communication between client and server. (for Ver.6)
 * Confirm to the CSP (Content Security Policy).
+* Improve the architecture of formatted value, and fix the but in updating the formatted value.
 * Revise the paid online course.
 
 Moreover, we are intend to enhance the value of INTER-Mediator and continue to the following activities.
