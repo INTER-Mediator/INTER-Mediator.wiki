@@ -19,7 +19,7 @@ Ready to Deployment
 * 勉強会やもくもく会などのコミュニティ活動を通じた普及活動
 * Webサイトを中心とした、開発者向けコンテンツの充実
 
-2015年1月XX日　INTER-Mediator Directive Committee
+2015年1月22日　INTER-Mediator Directive Committee
 
 ***
 ## Direction of INTER-Mediator - the First Half of 2015
@@ -39,5 +39,5 @@ Moreover, we are intend to enhance the value of INTER-Mediator and continue to t
 * Promote with the study meeting and community activities.
 * Improve the contents for developers mainly on the web site.
 
-Jan xx, 2015
+Jan 22, 2015
 INTER-Mediator Directive Committee
