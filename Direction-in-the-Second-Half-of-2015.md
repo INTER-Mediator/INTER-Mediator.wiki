@@ -1,4 +1,4 @@
-# INTER-Mediatorの方向性（2015年下半期）
+## INTER-Mediatorの方向性（2015年下半期）
 
 2015年より、INTER-Mediator Directive Committeeを形成し、学習コンテンツの制作やイベントの運営が活発化しました。引き続き、下半期においても開発やマーケティング活動を活発化し、INTER-Mediatorの実利用を促進します。上半期は「Ready to Deployment（すでに実稼働が可能）」をスローガンと考えましたが、下半期は「Take One Step Further（さらに一歩踏み込む）」を掲げます。注目いただいている皆さんには、さらに一歩踏み込んで、Webアプリケーションの開発をINTER-Mediatorで進めてみるといった流れを作りたいと考えています。
 
@@ -17,7 +17,7 @@
 
 2015年7月2日　INTER-Mediator Directive Committee
 
-# Direction of INTER-Mediator - the Second Half of 2015
+## Direction of INTER-Mediator - the Second Half of 2015
 
 The latest release was Ver.4.6 and it was the last one of 2014. We think INTER-Mediator has already accomplished to develop workable web applications; i.e., INTER-Mediator has not only the fundamental functions but also the useful ones for web application. Nowadays, INTER-Mediator is "Ready to Deployment" and enough to be practical.
 
