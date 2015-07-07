@@ -49,10 +49,10 @@
 * 既存のFileMaker Databaseアプリケーションの移行方法を数点、具体的サンプルとして示す。
 * WebクライアントのUIをGUIで簡単に作成できるツールを追加する
 
+2015年7月7日　INTER-Mediator Directive Committee
+
+
 ## Direction of INTER-Mediator (The second half of 2015)
-
-2015年7月2日　INTER-Mediator Directive Committee
-
 
 ### The Report for the First Half of 2015
 
