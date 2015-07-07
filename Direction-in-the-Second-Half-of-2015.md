@@ -46,16 +46,38 @@
 
 2015年7月2日　INTER-Mediator Directive Committee
 
-## Direction of INTER-Mediator - the Second Half of 2015
+### The Report for the First Half of 2015
 
-The latest release was Ver.4.6 and it was the last one of 2014. We think INTER-Mediator has already accomplished to develop workable web applications; i.e., INTER-Mediator has not only the fundamental functions but also the useful ones for web application. Nowadays, INTER-Mediator is "Ready to Deployment" and enough to be practical.
+We've formed the INTER-Mediator Directive Committee at the start of 2015. It led to activate to publish the material to study and also meetings. The Direction of the First Half of 2015 is here. The topics in the first half is below.
 
-We are going to do the next action plans in the next half year.
+* Stable version 5.0 was released. Also did ver.4.7 and 5.1.
+* Support the soft-delete (or logical delete).
+* Complete the script to generate the VM for trial and study, and prepare it for each minor version.
+* Renewed our web sites, and each domain (com/info/org) has a different role.
+* Internet Explorer 8 goes out of support browsers.
+* Support to upload a file into object field in FileMaker.
+* Copy the record with associated records (just for PDO, in developing version.)
+* Support to authenticate with LDAP server (in developing version.)
+* INTER-Mediator Directive Committee got started.
+* Our repository was moved to the organizational account INTER-Mediator on GitHub.
+* Study meetings were held at Feb., April and June in Tokyo, and Mokumoku meeting was held at Jan.
+* The hands-on study meeting was held at April in Osaka.
+* CircleCI is working for our CI activity, and TravisCI still is.
+
+### Slogan
+
+We set up the slogan "Ready to Deployment" for the first half. We decided to do it as "Take One Step Further" for second half. We hope a person with ambition can take a step to build a real web application development with INTER-Mediator.
+
+### Focusing Points in Development
+
+So our activities are rising, but the achievement in development is mainly minor updates. We couldn't finish the focusing points of the first half, and they should take over in this half.
 
 * Asynchronize the communication between client and server. (for Ver.6)
+* Revise the paid online course. (based on Ver.5)
 * Confirm to the CSP (Content Security Policy).
 * Improve the architecture of formatted value, and fix the but in updating the formatted value.
-* Revise the paid online course.
+
+### Focusing Points in Community
 
 Moreover, we are intend to enhance the value of INTER-Mediator and continue to the following activities.
 
@@ -63,4 +85,9 @@ Moreover, we are intend to enhance the value of INTER-Mediator and continue to t
 * Promote with the study meeting and community activities.
 * Improve the contents for developers mainly on the web site.
 
-July 2, 2015 INTER-Mediator Directive Committee
+We want to add the following activities to involve in the community.
+
+* Kick around the tool to build user interface.
+* Listing up the service providers for INTER-Mediator.
+
+July 7, 2015 INTER-Mediator Directive Committee
