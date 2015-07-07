@@ -1,3 +1,5 @@
+(English is available following to Japanese.)
+
 ## INTER-Mediatorの方向性（2015年下半期）
 
 ### 2015年上半期の活動報告
