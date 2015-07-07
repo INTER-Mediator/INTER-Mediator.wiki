@@ -63,7 +63,7 @@ We've formed the INTER-Mediator Directive Committee at the beginning of 2015. It
 * Complete the script to generate the VM for trial and study, and prepare it for each minor version.
 * Renewed our web sites, and each domain (com/info/org) has a different role.
 * Internet Explorer 8 became not supporting browsers.
-* New Feature: uploading a file into object field in FileMaker.
+* New Feature: uploading a file into the container field in FileMaker.
 * Copy the record with associated records (just for PDO, in developing version.)
 * New Feature: authentication with LDAP server (in developing version.)
 * INTER-Mediator Directive Committee got started.
