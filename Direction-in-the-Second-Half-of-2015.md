@@ -44,7 +44,10 @@
 * ユーザーインタフェース設計ツールの検討
 * INTER-Mediatorサービスプロバイダーリストの作成・公募
 
+## Direction of INTER-Mediator (The second half of 2015)
+
 2015年7月2日　INTER-Mediator Directive Committee
+
 
 ### The Report for the First Half of 2015
 
