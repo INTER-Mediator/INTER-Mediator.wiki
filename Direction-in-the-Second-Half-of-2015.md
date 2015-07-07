@@ -7,11 +7,11 @@
 2015年より、INTER-Mediator Directive Committeeを形成し、学習コンテンツの制作やイベントの運営が活発化しました。以下のようなトピックがありました。上半期の方向性は、[こちら](https://github.com/INTER-Mediator/INTER-Mediator/wiki/Direction-in-the-First-Half-of-2015)です。
 
 * 安定バージョンのVer.5.0をリリース（他にVer.4.7、Ver.5.1をリリース）
-* 論理削除のサポート
+* 論理削除のサポート（バージョン4.7）
 * 試用や学習用のVM作成スクリプトを作成し、リリースごとにVMを配布
 * Webサイトのリニューアル（com/info/orgの役割分担）
-* Internet Explorer 8をサポート対象外に
-* FileMakerのオブジェクトフィールドへのファイルアップロードをサポート
+* Internet Explorer 8をサポート対象外に（バージョン5.0以降）
+* FileMakerのオブジェクトフィールドへのファイルアップロードをサポート（バージョン5.1）
 * レコードのコピーのサポート（PDOのみ、開発中版）
 * LDAPサーバを利用した認証のサポート（開発中版）
 * INTER-Mediator Directive Committeeの活動を開始
@@ -59,13 +59,13 @@
 We've formed the INTER-Mediator Directive Committee at the beginning of 2015. It led to activate to publish the material to study and also meetings. The Direction of the First Half of 2015 is [here](https://github.com/INTER-Mediator/INTER-Mediator/wiki/Direction-in-the-First-Half-of-2015). The topics in the first half is below.
 
 * Stable version 5.0 was released. Also ver.4.7 and 5.1 were out.
-* New Feature: the soft-delete (or logical delete).
+* New Feature: the soft-delete (or logical delete) (version 4.7).
 * Complete the script to generate the VM for trial and study, and prepare it for each minor version.
 * Renewed our web sites, and each domain (com/info/org) has a different role.
-* Internet Explorer 8 became not supporting browsers.
-* New Feature: uploading a file into the container field in FileMaker.
-* Copy the record with associated records (just for PDO, in developing version.)
-* New Feature: authentication with LDAP server (in developing version.)
+* Internet Explorer 8 became not supporting browsers (version 5.0 or later).
+* New Feature: uploading a file into the container field in FileMaker (version 5.1).
+* New Feature: Copy the record with associated records (just for PDO, in developing version).
+* New Feature: authentication with LDAP server (in developing version).
 * INTER-Mediator Directive Committee got started.
 * Our repository was moved to the organizational account INTER-Mediator on GitHub.
 * Study meetings were held at Feb., April and June in Tokyo, and Mokumoku meeting was held at Jan.
