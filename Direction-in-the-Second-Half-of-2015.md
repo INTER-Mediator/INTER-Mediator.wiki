@@ -51,7 +51,7 @@
 
 ### The Report for the First Half of 2015
 
-We've formed the INTER-Mediator Directive Committee at the start of 2015. It led to activate to publish the material to study and also meetings. The Direction of the First Half of 2015 is here. The topics in the first half is below.
+We've formed the INTER-Mediator Directive Committee at the start of 2015. It led to activate to publish the material to study and also meetings. The Direction of the First Half of 2015 is [here](https://github.com/INTER-Mediator/INTER-Mediator/wiki/Direction-in-the-First-Half-of-2015). The topics in the first half is below.
 
 * Stable version 5.0 was released. Also did ver.4.7 and 5.1.
 * Support the soft-delete (or logical delete).
