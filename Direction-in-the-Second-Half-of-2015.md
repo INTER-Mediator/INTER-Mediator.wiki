@@ -43,7 +43,7 @@
 
 加えて、以下の項目を、コミュニティ活動で取り組む目標とします。
 
-* INTER-Mediatorサービスプロバイダーリストの作成・公募
+* INTER-Mediatorサービスプロバイダーリストの作成・公募。
 * モバイルデバイスへの展開。
 * Webアプリの外観デザインのカスタマイズ方法を示す。現在提供しているサンプルの中の数点に対し、実際にカスタマイズ例を見せる。
 * 既存のFileMaker Databaseアプリケーションの移行方法を数点、具体的サンプルとして示す。
@@ -95,7 +95,10 @@ Moreover, we are intend to enhance the value of INTER-Mediator and continue to t
 
 We want to add the following activities to involve in the community.
 
-* Kick around the tool to build user interface.
 * Listing up the service providers for INTER-Mediator.
+* Show examples for mobile device.
+* Show the customization with the web application design from some samples.
+* Show the migration from existing FileMaker database as concrete samples.
+* Kick around a GUI-based tool to build the UI for web client intuitively.
 
 July 7, 2015 INTER-Mediator Directive Committee
