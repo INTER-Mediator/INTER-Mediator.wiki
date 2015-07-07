@@ -70,7 +70,7 @@ We've formed the INTER-Mediator Directive Committee at the beginning of 2015. It
 * Our repository was moved to the organizational account INTER-Mediator on GitHub.
 * Study meetings were held at Feb., April and June in Tokyo, and Mokumoku meeting was held at Jan.
 * The hands-on study meeting was held at April in Osaka.
-* CircleCI is working for our CI activity, and TravisCI still is.
+* CircleCI is working for our CI activity, and Travis CI still is.
 
 ### Slogan
 
