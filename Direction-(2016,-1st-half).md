@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2016年上半期）【作成中】
+# INTER-Mediatorの方向性（2016年上半期）
 
 ## 2015年下半期の活動報告
 
@@ -29,6 +29,7 @@ Challenge to Your Practical Application（自分の周りの実用アプリケ�
 
 * データベースから読み出す時のAJAX通信の非同期化（Ver.6への目標）
 * 有償オンラインコースの改定（予定では、あと2つのChapterの執筆が必要）
+* Validationに関して実装を見直して、クライアント及びサーバーの両方での適用
 * PHP 7のサポート
 * 書式を指定して表示する手法の改良、およびその編集結果の更新処理の適正化
 * サンプルデータベースのCSSを中心に改良を行い、完成度の高いサイトの見栄えを実現することで、実用性の高さをアピールする
@@ -54,25 +55,22 @@ Challenge to Your Practical Application（自分の周りの実用アプリケ�
 英語は日本語が確定してから翻訳
 ============
 
-Direction of INTER-Mediator (The second half of 2015)
+# Direction of INTER-Mediator (The first half of 2016)
 
-The Report for the First Half of 2015
+## The Report for the Second Half of 2015
 
-We've formed the INTER-Mediator Directive Committee at the beginning of 2015. It led to activate to publish the material to study and also meetings. The Direction of the First Half of 2015 is here. The topics in the first half is below.
+Although We have hold the event which is bigger than usual and authored the study book, the improvement of INTER-Mediator was minor level. We know that we couldn't advance any development matters that we've picked up, the current issue is to make more achievements with putting development force into this community. The topics in the second half is below.
 
-Stable version 5.0 was released. Also ver.4.7 and 5.1 were out.
-New Feature: the soft-delete (or logical delete) (version 4.7).
-Complete the script to generate the VM for trial and study, and prepare it for each minor version.
-Renewed our web sites, and each domain (com/info/org) has a different role.
-Internet Explorer 8 became not supporting browsers (version 5.0 or later).
-New Feature: uploading a file into the container field in FileMaker (version 5.1).
-New Feature: Copy the record with associated records (just for PDO, in developing version).
-New Feature: authentication with LDAP server (in developing version).
-INTER-Mediator Directive Committee got started.
-Our repository was moved to the organizational account INTER-Mediator on GitHub.
-Study meetings were held at Feb., April and June in Tokyo, and Mokumoku meeting was held at Jan.
-The hands-on study meeting was held at April in Osaka.
-CircleCI is working for our CI activity, and Travis CI still is.
+* We've released Ver.5.2, and Ver.5.3 is just around the corner.
+* Database update operations asynchronously work, and it contributes the improvement of usability (Ver.5.3-dev).
+* Google OAuth is available (Ver.5.3-dev).
+* The mobile app sample with jQuery is added, and touch event processing is implemented (Ver.5.3-dev).
+* Improve with the compatibility of CSP（Content Security Policy） (Ver.5.3-dev).
+* 東京で8月に、初心者向けハンズオンを国立情報学研究所で開催した。
+* 大阪で11月に開催されたK-OFに出展するとともに、ワークショップを開催し、実用途に即した開発手法をデモした。開発内容はドキュメントも残した。
+* 東京の平日夜の勉強会を10月に開催
+* 学習用コンテンツをChaper 7まで完成させた
+
 Slogan
 
 We set up the slogan "Ready to Deployment" for the first half. We decided to do it as "Take One Step Further" for second half. We hope a person with ambition can take a step to build a real web application development with INTER-Mediator.
