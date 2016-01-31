@@ -49,12 +49,9 @@ Challenge to Your Practical Application（自分の周りの実用アプリケ�
 * 既存のFileMaker Databaseアプリケーションの移行方法を数点、具体的サンプルとして示す。
 * WebクライアントのUIをGUIで簡単に作成できるツールを追加する
 
-2016年1月15日　INTER-Mediator Directive Committee
+2016年2月1日　INTER-Mediator Directive Committee
 
-============
-英語は日本語が確定してから翻訳
-============
-
+==========
 # Direction of INTER-Mediator (The first half of 2016)
 
 ## The Report for the Second Half of 2015
@@ -66,35 +63,42 @@ Although We have hold the event which is bigger than usual and authored the stud
 * Google OAuth is available (Ver.5.3-dev).
 * The mobile app sample with jQuery is added, and touch event processing is implemented (Ver.5.3-dev).
 * Improve with the compatibility of CSP（Content Security Policy） (Ver.5.3-dev).
-* 東京で8月に、初心者向けハンズオンを国立情報学研究所で開催した。
-* 大阪で11月に開催されたK-OFに出展するとともに、ワークショップを開催し、実用途に即した開発手法をデモした。開発内容はドキュメントも残した。
-* 東京の平日夜の勉強会を10月に開催
-* 学習用コンテンツをChaper 7まで完成させた
+* INTER-Mediator hands-on event for novices was held in NII at Tokyo, August 2015.
+* We participated the K-OF in Osaka at Nov. 2015, and held the workshop about a practical application. After that we made the documentation of the result.
+* The study meeting was held in Tokyo, October 2015.
+* The study book was finished until Chapter 7.
 
-Slogan
+## Slogan
 
-We set up the slogan "Ready to Deployment" for the first half. We decided to do it as "Take One Step Further" for second half. We hope a person with ambition can take a step to build a real web application development with INTER-Mediator.
+Challenge to Your Practical Application
 
-Focusing Points in Development
+* 2015 1st Half: Ready to Deployment
+* 2015 2nd Half: Take One Step Further
 
-So our activities are rising, but the achievement in development is mainly minor updates. We couldn't finish the focusing points of the first half, and they should take over in this half.
+## Focusing Points in Development
 
-Asynchronize the communication between client and server. (for Ver.6)
-Revise the paid online course. (based on Ver.5)
-Confirm to the CSP (Content Security Policy).
-Improve the architecture of formatted value, and fix the but in updating the formatted value.
-Focusing Points in Community
+So our activities are rising, but the achievement in development is mainly minor updates. We couldn't finish the focusing points of the last half, and they should take over in this half.
+
+* Asynchronies the communication between client and server on reading. (for Ver.6)
+* Revise the paid online course. (2 chapters should be written.)
+* Improve the implementation about the validation as both client and server side.
+* Adapt to PHP 7
+* Improve the architecture of formatted value, and fix the but in updating the formatted value.
+* Cheer up the CSS definitions for samples, and the look and feel of samples go into the state-of-the-art appearances.
+
+## Focusing Points in Community
 
 Moreover, we are intend to enhance the value of INTER-Mediator and continue to the following activities.
 
-Continuously develop with the Open Source method.
-Promote with the study meeting and community activities.
-Improve the contents for developers mainly on the web site.
+* Continuously develop with the Open Source method.
+* Promote with the study meeting and community activities.
+* Improve the contents for developers mainly on the web site.
+
 We want to add the following activities to involve in the community.
 
-Listing up the service providers for INTER-Mediator.
-Show examples for mobile device.
-Show the customization with the web application design from some samples.
-Show the migration from existing FileMaker database as concrete samples.
-Kick around a GUI-based tool to build the UI for web client intuitively.
-July 7, 2015 INTER-Mediator Directive Committee
+* Listing up the service providers for INTER-Mediator.
+* Show the customization with the web application design from some samples.
+* Show the migration from existing FileMaker database as concrete samples.
+* Kick around a GUI-based tool to build the UI for web client intuitively.
+
+Feb 1, 2016 INTER-Mediator Directive Committee
