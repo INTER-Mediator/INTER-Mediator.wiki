@@ -1,4 +1,4 @@
-# INTER-Mediator-Server用Boxファイル作成手順
+# INTER-Mediator-Server VM用Boxファイル作成手順
 
 ## VirtualBoxをインストール
 
