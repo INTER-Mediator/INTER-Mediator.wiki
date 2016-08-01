@@ -1,9 +1,15 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBoxをインストール
+## VirtualBox 5.1.xをインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.2/SHA256SUMS>
+
+## Vagrant 1.8.4以降をインストール
+
+- <https://www.vagrantup.com/downloads.html>からダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/1.8.5/vagrant_1.8.5_SHA256SUMS>
+- もしくはGPGでファイル署名を検証
 
 ## VirtualBox上でUbuntu Server 14.04.3 LTSをインストール
 	名前：Ubuntu Server
@@ -38,17 +44,18 @@ $ aptitude show linux-generic
 $ sudo vi /etc/apt/preferences.d/linux-kernel.pref
 ```
 	Package: linux-generic
-	Pin: version 3.13.0.77.83
+	Pin: version 3.13.0.92.99
 	Pin-Priority: 1001
 
 	Package: linux-headers-generic
-	Pin: version 3.13.0.77.83
+	Pin: version 3.13.0.92.99
 	Pin-Priority: 1001
 
 	Package: linux-image-generic
-	Pin: version 3.13.0.77.83
+	Pin: version 3.13.0.92.99
 	Pin-Priority: 1001
 
+### Insert Guest Additions CD image...を選択後
 ```
 $ sudo blkid
 $ sudo mount /dev/sr0 /media/cdrom/
