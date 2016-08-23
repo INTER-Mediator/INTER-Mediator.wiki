@@ -6,7 +6,7 @@ INTER-Mediator Directive Committee
 
 ## 重点開発課題
 
-### Ver.5.5
+### Ver.5.5（2016年末頃を予測）
 * PHP 7のサポート
 * Seleniumを利用したサンプルアプリケーションレベルでの統合テスト
 * サンプルデータベースのCSSを中心に改良を行い、完成度の高いサイトの見栄えを実現することで、実用性の高さをアピールする
@@ -38,7 +38,7 @@ INTER-Mediator Directive Committee
 
 ## Focusing Points in Development
 
-### Ver.5.5
+### Ver.5.5 (expected at the end of 2016 or around)
 * Adapt to PHP 7.
 * Integration test code for sample applications with Selenium.
 * Cheer up the CSS definitions for samples, and the look and feel of samples go into the state-of-the-art appearances.
