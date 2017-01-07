@@ -3,83 +3,88 @@
 ## VirtualBox 5.1.xをインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.2/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.8/SHA256SUMS>
 
 ## Vagrant 1.8.4以降をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/1.8.5/vagrant_1.8.5_SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/1.8.7/vagrant_1.8.7_SHA256SUMS>
 - もしくはGPGでファイル署名を検証
 
-## VirtualBox上でUbuntu Server 14.04.3 LTSをインストール
-	名前：Ubuntu Server
-	メモリーサイズ：1024MB
-	Language：English
-	Keyboard：Japanese
-	Hostname：inter-mediator-server
-	Username：developer
-	Software：OpenSSH server、LAMP server、Mail server、PostgreSQL database
-	Postfix：Local only、証明書は作らない
+## VirtualBox上でAlpine Linux 3.4.6をインストール
+
+- <https://www.alpinelinux.org/downloads/>からダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.4/releases/x86_64/alpine-3.4.6-x86_64.iso.sha256>
+- もしくはGPGでファイル署名を検証
+
+- 名前：Alpine Linux
+- メモリーサイズ：1024MB
+- 起動後にrootアカウントでログイン
 
 ```
-$ sudo vi /etc/sudoers.d/inter-mediator-server
+# setup-alpine
+Select keyboard layout [none] jp
+Enter system hostname (short form, e.g. 'foo') [localhost] inter-mediator-server
+Which one do you want to initialize? (or '?' or 'done') [eth0] 
+Ip address for eth0? (or 'dhcp', 'none', '?') [dhcp] 
+Do you want to do any manual network configuration? [no] 
+Changing password for root
+New password: ********* (dist-docs/vm-for-trial/index.phpを参照)
+Retype password: *********
+Which timezone are you in? ('?' for list) [UTF] Japan
+HTTP/FTP proxy URL? (e.g. 'http://proxy:8080', or 'none') [none] 
+Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 6
+Which SSH server? ('openssh', 'dropbear', or 'none') [openssh] 
+Which NTP client to run ('busybox', 'openntpd', 'chrony', or 'none') [chrony] 
+Which disk(s) would you like to use? (or '?' for help or 'none') [none] sda
+How would you like to use it? ('sys', 'data', 'lvm' or '?' for help) [?] sys
+WARNING: Erase the above disk(s) and continue? [y/N] y
+
+# poweroff
+```
+
+## パッケージの追加等
+
+- alpine.isoをアンマウントしてから起動
+
+```
+# apk update
+# apk upgrade
+
+# apk add --no-cache bash
+
+# apk add --no-cache sudo
+# adduser developer
+# vi /etc/sudoers.d/inter-mediator-server
 developer   ALL=(ALL)   NOPASSWD:ALL
-```
 
-## カーネル等をアップデート
-```
-$ sudo aptitude update
-$ sudo aptitude full-upgrade --assume-yes
+# exit
 ```
 
 ## Guest Additionsをインストール
+
+- developerアカウントでログイン
+
 ```
-$ sudo aptitude install build-essential module-assistant
-$ sudo m-a prepare
-$ sudo /sbin/reboot
+$ sudo vi /etc/apk/repositories
+http://dl-5.alpinelinux.org/alpine/v3.4/main
+http://dl-5.alpinelinux.org/alpine/v3.4/community
+http://dl-5.alpinelinux.org/alpine/edge/main
+http://dl-5.alpinelinux.org/alpine/edge/community
+http://dl-5.alpinelinux.org/alpine/edge/testing
+
+$ sudo apk update
+$ sudo apk upgrade
+$ sudo apk add --no-cache virtualbox-guest-modules-grsec virtualbox-additions-grsec
+$ sudo reboot
 ```
 
 ```
-$ aptitude show linux-generic
-$ sudo vi /etc/apt/preferences.d/linux-kernel.pref
-```
-	Package: linux-generic
-	Pin: version 3.13.0.92.99
-	Pin-Priority: 1001
-
-	Package: linux-headers-generic
-	Pin: version 3.13.0.92.99
-	Pin-Priority: 1001
-
-	Package: linux-image-generic
-	Pin: version 3.13.0.92.99
-	Pin-Priority: 1001
-
-### Insert Guest Additions CD image...を選択後
-```
-$ sudo blkid
-$ sudo mount /dev/sr0 /media/cdrom/
-$ cd /media/cdrom
-$ sudo ./VBoxLinuxAdditions.run
-$ lsmod | grep -io vboxguest
-$ ls -al /sbin/mount.vboxsf
-$ sudo /sbin/shutdown -h now
+$ sudo lsmod | grep -io vboxguest
+$ sudo poweroff
 ```
 
 ## boxファイルに変換
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server/Ubuntu\ Server.vbox --output INTER-Mediator-Server-Ubuntu-14.04.3.box
-```
-
-## 32bit版VM関連のメモ
-### Vagrantfile
-	config.vm.box_url = "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box"
-	#config.ssh.username = "developer"
-	#config.ssh.password = "*********"
-	#config.ssh.pty = true
-
-```
-sudo aptitude install mysql-server --assume-yes
-sudo aptitude install php5-mysql --assume-yes
-source /var/www/html/INTER-Mediator/dist-docs/vm-for-trial/dbupdate.sh
+$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.4.6.box
 ```
