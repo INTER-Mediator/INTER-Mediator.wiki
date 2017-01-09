@@ -3,18 +3,18 @@
 ## VirtualBox 5.1.xをインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.8/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.12/SHA256SUMS>
 
-## Vagrant 1.8.4以降をインストール
+## Vagrant 1.9.xをインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/1.8.7/vagrant_1.8.7_SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/1.9.1/vagrant_1.9.1_SHA256SUMS>
 - もしくはGPGでファイル署名を検証
 
-## VirtualBox上でAlpine Linux 3.4.6をインストール
+## VirtualBox上でAlpine Linux 3.5.xをインストール
 
-- <https://www.alpinelinux.org/downloads/>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.4/releases/x86_64/alpine-3.4.6-x86_64.iso.sha256>
+- <https://www.alpinelinux.org/downloads/>からstandard版をダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://fr.alpinelinux.org/alpine/v3.5/releases/x86_64/alpine-standard-3.5.0-x86_64.iso.sha256>
 - もしくはGPGでファイル署名を検証
 
 - 名前：Alpine Linux
@@ -67,8 +67,8 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 
 ```
 $ sudo vi /etc/apk/repositories
-http://dl-5.alpinelinux.org/alpine/v3.4/main
-http://dl-5.alpinelinux.org/alpine/v3.4/community
+http://dl-5.alpinelinux.org/alpine/v3.5/main
+http://dl-5.alpinelinux.org/alpine/v3.5/community
 http://dl-5.alpinelinux.org/alpine/edge/main
 http://dl-5.alpinelinux.org/alpine/edge/community
 http://dl-5.alpinelinux.org/alpine/edge/testing
@@ -86,5 +86,5 @@ $ sudo poweroff
 
 ## boxファイルに変換
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.4.6.box
+$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.5.0.box
 ```
