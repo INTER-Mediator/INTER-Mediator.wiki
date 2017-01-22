@@ -75,12 +75,15 @@ http://dl-5.alpinelinux.org/alpine/edge/testing
 
 $ sudo apk update
 $ sudo apk upgrade
-$ sudo apk add --no-cache virtualbox-guest-modules-grsec virtualbox-additions-grsec
+$ sudo apk add --no-cache virtualbox-guest-additions
+$ sudo rc-update add virtualbox-guest-additions default
 $ sudo reboot
 ```
 
+- /etc/sshフォルダ内のファイルを更新
+
 ```
-$ sudo lsmod | grep -io vboxguest
+$ dmesg | grep vboxsf
 $ sudo poweroff
 ```
 
