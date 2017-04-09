@@ -3,7 +3,7 @@
 ## VirtualBox 5.1.xをインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.12/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.18/SHA256SUMS>
 
 ## Vagrant 1.9.xをインストール
 
