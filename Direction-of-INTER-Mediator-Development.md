@@ -1,19 +1,23 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2016-08-24更新）
+# INTER-Mediatorの方向性（201７-06-24更新）
 
 INTER-Mediator Directive Committee
 
 ## 重点開発課題
 
-### Ver.5.6（2016年末頃を予測）
-* サンプルデータベースのCSSを中心に改良を行い、完成度の高いサイトの見栄えを実現することで、実用性の高さをアピールする
-
-### After Ver.5.6
-* データベースから読み出す時のAJAX通信の非同期化（Ver.6への目標）
+### Ver.5.7（2017年末頃を予測）
+* データのフォーマット指定をクライアントサイトで実施
+* FileMaker Data APIを通じたFileMaker Serverの利用
 * Seleniumを利用したサンプルアプリケーションレベルでの統合テスト
+
+### Ver.6（2018年前半を予測）
+* データベースから読み出す時のAJAX通信の非同期化
 * Validationに関して実装を見直して、クライアント及びサーバーの両方での適用
-* 書式を指定して表示する手法の改良、およびその編集結果の更新処理の適正化
+* Node.jsベースのサーバーも稼働させ、Validation、クライアント間同期等に利用する
+* Legacy PHPのサポートをやめる（Ver.5.5以降のサポートとする）
+* ECMAScript 6の機能で実装を進める。ブラウザはPromiseの実装を必須とする
+* フィールド単位のUndo、エラー処理の洗練化、読み出し時のフィールド制約
 
 ## 重点的に取り組むコミュニティ活動
 
@@ -31,21 +35,25 @@ INTER-Mediator Directive Committee
 * WebクライアントのUIをGUIで簡単に作成できるツールを追加する
 
 ==========
-# Direction of INTER-Mediator (Updated at 2016-08-24)
+# Direction of INTER-Mediator (Updated at 2016-06-24)
 
 INTER-Mediator Directive Committee
 
 ## Focusing Points in Development
 
-### Ver.5.6 (expected at the end of 2016 or around)
-* Cheer up the CSS definitions for samples, and the look and feel of samples go into the state-of-the-art appearances.
-
-### After Ver.5.6
-
-* Asynchronies the communication between client and server on reading. (for Ver.6)
+### Ver.5.7 (expected at the end of 2017 or around)
+* Data formatting on the client side with data-im-format attribute.
+* FileMaker Server can be accessed via FileMaker Data API
 * Integration test code for sample applications with Selenium.
+
+### After Ver.6 (expected in the middle of 2018 or around)
+
+* Asynchronies the communication between client and server on reading.
 * Improve the implementation about the validation as both client and server side.
-* Improve the architecture of formatted value, and fix the but in updating the formatted value.
+* Node.js server is introduced alone with PHP components.
+* Legacy PHPs are eliminated. Minimum is PHP 5.5.
+* JapaScript codes follows ECMAScript 6, and browsers should support Promise. 
+* Undo within each UI components, customizable error handling, adding field information in query access.
 
 ## Focusing Points in Community
 
