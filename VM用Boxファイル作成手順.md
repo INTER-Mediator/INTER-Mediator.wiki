@@ -3,7 +3,12 @@
 ## VirtualBox 5.1.xをインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.18/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.28/SHA256SUMS>
+
+```
+$ openssl sha256 VirtualBox-5.1.28-117968-OSX.dmg 
+SHA256(VirtualBox-5.1.28-117968-OSX.dmg)= a85053baaf4e56a7be100d585ebff3c11dc3b48b20b8e1446a1caeeb913e42eb
+```
 
 ## Vagrant 1.9.xをインストール
 
