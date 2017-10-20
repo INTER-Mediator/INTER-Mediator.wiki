@@ -10,11 +10,17 @@ $ openssl sha256 VirtualBox-5.1.28-117968-OSX.dmg
 SHA256(VirtualBox-5.1.28-117968-OSX.dmg)= a85053baaf4e56a7be100d585ebff3c11dc3b48b20b8e1446a1caeeb913e42eb
 ```
 
-## Vagrant 1.9.xをインストール
+## Vagrant 2.0.0をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/1.9.1/vagrant_1.9.1_SHA256SUMS>
-- もしくはGPGでファイル署名を検証
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.0.0/vagrant_2.0.0_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.0.0/vagrant_2.0.0_SHA256SUMS.sig>
+
+```
+$ gpg --verify vagrant_2.0.0_SHA256SUMS.sig vagrant_2.0.0_SHA256SUMS
+$ shasum -a 256 vagrant_2.0.0_x86_64.dmg 
+596fba741f99a083eed9751973b4a3016c99de611165ca561922008d23008494  vagrant_2.0.0_x86_64.dmg
+```
 
 ## VirtualBox上でAlpine Linux 3.5.xをインストール
 
