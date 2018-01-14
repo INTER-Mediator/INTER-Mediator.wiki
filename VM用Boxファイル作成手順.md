@@ -68,10 +68,7 @@ WARNING: Erase the above disk(s) and continue? [y/N] y
 ```
 # apk update
 # apk upgrade
-
-# apk add --no-cache bash
-
-# apk add --no-cache sudo
+# apk add --no-cache bash sudo
 # adduser developer
 # vi /etc/sudoers.d/inter-mediator-server
 developer   ALL=(ALL)   NOPASSWD:ALL
@@ -94,14 +91,8 @@ http://dl-4.alpinelinux.org/alpine/edge/testing
 
 $ sudo apk update
 $ sudo apk upgrade
-$ sudo apk add --no-cache virtualbox-additions-grsec
-( $ sudo apk add --no-cache virtualbox-guest-additions )
-( $ sudo rc-update add virtualbox-guest-additions default )
-$ sudo su
-# echo vboxpci >> /etc/modules
-# echo vboxdrv >> /etc/modules
-# echo vboxnetflt >> /etc/modules
-# exit
+$ sudo apk add --no-cache virtualbox-guest-additions virtualbox-guest-modules-virthardened
+$ sudo rc-update add virtualbox-guest-additions default
 $ sudo reboot
 ```
 
