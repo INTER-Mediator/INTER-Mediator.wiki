@@ -1,25 +1,25 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 5.2.xをインストール
+## VirtualBox 5.1.xをインストール
 
-- <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.2.4/SHA256SUMS>
+- <https://www.virtualbox.org/wiki/Download_Old_Builds_5_1>からダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.32/SHA256SUMS>
 
 ```
-$ openssl sha256 VirtualBox-5.2.4-119785-OSX.dmg 
-SHA256(VirtualBox-5.2.4-119785-OSX.dmg)= 30ffeea2f92fa6e649f9004859f1ef318368e6876d9a74e8c644a3110af23ddf
+$ shasum -a 256 VirtualBox-5.1.32-120294-OSX.dmg
+6a2365320cd26d0aefc3c30bbbccbb0c0512b60085d28ca12f921615f34fcbaf  VirtualBox-5.1.32-120294-OSX.dmg
 ```
 
-## Vagrant 2.0.1をインストール
+## Vagrant 2.0.2をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.0.1/vagrant_2.0.1_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.0.1/vagrant_2.0.1_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.0.2/vagrant_2.0.2_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.0.2/vagrant_2.0.2_SHA256SUMS.sig>
 
 ```
-$ gpg --verify vagrant_2.0.1_SHA256SUMS.sig vagrant_2.0.1_SHA256SUMS
-$ shasum -a 256 vagrant_2.0.1_x86_64.dmg 
-955fca5295be41a6a7dbb2a49f2ce0a8c14bc1fc598fcd196d1a8631932c1906  vagrant_2.0.1_x86_64.dmg
+$ gpg --verify vagrant_2.0.2_SHA256SUMS.sig vagrant_2.0.2_SHA256SUMS
+$ shasum -a 256 vagrant_2.0.2_x86_64.dmg
+c5dd5b8c7193844a6cc5b6f79b0c878cd144f1eebbac72ad70de0f3cfdb31d93  vagrant_2.0.2_x86_64.dmg
 ```
 
 ## VirtualBox上でAlpine Linux 3.7.xをインストール
@@ -51,7 +51,7 @@ New password: ********* (dist-docs/vm-for-trial/index.phpを参照)
 Retype password: *********
 Which timezone are you in? ('?' for list) [UTF] Japan
 HTTP/FTP proxy URL? (e.g. 'http://proxy:8080', or 'none') [none] 
-Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 6
+Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 27
 Which SSH server? ('openssh', 'dropbear', or 'none') [openssh] 
 Which NTP client to run ('busybox', 'openntpd', 'chrony', or 'none') [chrony] 
 Which disk(s) would you like to use? (or '?' for help or 'none') [none] sda
@@ -83,11 +83,11 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 ```
 $ sudo vi /etc/apk/repositories
 #/media/cdrom/apks
-http://dl-4.alpinelinux.org/alpine/v3.7/main
-http://dl-4.alpinelinux.org/alpine/v3.7/community
-http://dl-4.alpinelinux.org/alpine/edge/main
-http://dl-4.alpinelinux.org/alpine/edge/community
-http://dl-4.alpinelinux.org/alpine/edge/testing
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.7/main
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.7/community
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/main
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/community
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/testing
 
 $ sudo apk update
 $ sudo apk upgrade
