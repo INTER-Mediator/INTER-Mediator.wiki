@@ -1,13 +1,13 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 5.1.xをインストール
+## VirtualBox 5.1.34をインストール
 
 - <https://www.virtualbox.org/wiki/Download_Old_Builds_5_1>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.32/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.34/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-5.1.32-120294-OSX.dmg
-6a2365320cd26d0aefc3c30bbbccbb0c0512b60085d28ca12f921615f34fcbaf  VirtualBox-5.1.32-120294-OSX.dmg
+$ shasum -a 256 VirtualBox-5.1.34-121010-OSX.dmg
+3981d9d7b8b2c64d3f6268c973c3fa52a64a89717225248b3f4119b9c7ef4573  VirtualBox-5.1.34-121010-OSX.dmg
 ```
 
 ## Vagrant 2.0.2をインストール
@@ -22,7 +22,7 @@ $ shasum -a 256 vagrant_2.0.2_x86_64.dmg
 c5dd5b8c7193844a6cc5b6f79b0c878cd144f1eebbac72ad70de0f3cfdb31d93  vagrant_2.0.2_x86_64.dmg
 ```
 
-## VirtualBox上でAlpine Linux 3.7.xをインストール
+## VirtualBox上でAlpine Linux 3.7をインストール
 
 - <https://www.alpinelinux.org/downloads/>からstandard版をダウンロード
 - ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.7/releases/x86_64/alpine-standard-3.7.0-x86_64.iso.sha256>
@@ -107,6 +107,40 @@ $ sudo poweroff
 ```
 $ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.7.0.box
 ```
+
+## （参考）VirtualBox上でCentOS 7.4をインストールする場合
+
+- <http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-1708.iso>からLTS版をダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://lists.centos.org/pipermail/centos-announce/2017-September/022532.html>
+- もしくはGPGでファイル署名を検証
+
+```
+$ shasum -a 256 CentOS-7-x86_64-Minimal-1708.iso 
+bba314624956961a2ea31dd460cd860a77911c1e0a56e4820a12b9c5dad363f5  CentOS-7-x86_64-Minimal-1708.iso
+```
+
+- 名前：CentOS
+- メモリーサイズ：1024MB
+- Language：日本語
+- インストール先：自動パーティション
+- ネットワークとホスト名：イーサネットをオン
+- ホスト名：inter-mediator-server
+- ROOTパスワード：********* (dist-docs/vm-for-trial/index.phpを参照)
+- ユーザーの作成：developer（管理者）
+- パスワード：********* (dist-docs/vm-for-trial/index.phpを参照)
+
+```
+$ sudo yum update
+$ sudo vi /etc/sudoers.d/inter-mediator-server
+developer   ALL=(ALL)   NOPASSWD:ALL
+```
+
+- /etc/sshフォルダ内のファイルを更新
+
+```
+$ vagrant package --base ~/VirtualBox\ VMs/CentOS/CentOS.vbox --output INTER-Mediator-Server-CentOS-7.4.box
+```
+
 
 ## （参考）VirtualBox上でUbuntu Server 16.04.3 LTSをインストールする場合
 
