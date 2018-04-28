@@ -1,25 +1,25 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 5.1.34をインストール
+## VirtualBox 5.1.36をインストール
 
 - <https://www.virtualbox.org/wiki/Download_Old_Builds_5_1>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.34/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.36/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-5.1.34-121010-OSX.dmg
-3981d9d7b8b2c64d3f6268c973c3fa52a64a89717225248b3f4119b9c7ef4573  VirtualBox-5.1.34-121010-OSX.dmg
+$ shasum -a 256 VirtualBox-5.1.36-122089-OSX.dmg
+78f26bce6db90d39ccb080129864d48eb5f45e4522e992f440ec1da13358e245  VirtualBox-5.1.36-122089-OSX.dmg
 ```
 
-## Vagrant 2.0.2をインストール
+## Vagrant 2.0.4をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.0.2/vagrant_2.0.2_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.0.2/vagrant_2.0.2_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.0.4/vagrant_2.0.4_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.0.4/vagrant_2.0.4_SHA256SUMS.sig>
 
 ```
-$ gpg --verify vagrant_2.0.2_SHA256SUMS.sig vagrant_2.0.2_SHA256SUMS
-$ shasum -a 256 vagrant_2.0.2_x86_64.dmg
-c5dd5b8c7193844a6cc5b6f79b0c878cd144f1eebbac72ad70de0f3cfdb31d93  vagrant_2.0.2_x86_64.dmg
+$ gpg --verify vagrant_2.0.4_SHA256SUMS.sig vagrant_2.0.4_SHA256SUMS
+$ shasum -a 256 vagrant_2.0.4_x86_64.dmg
+105fb631d5ae29f9f01d9680f52ba31e63727fefd77f360df9e91a528c354d01  vagrant_2.0.4_x86_64.dmg
 ```
 
 ## VirtualBox上でAlpine Linux 3.7をインストール
@@ -142,29 +142,33 @@ $ vagrant package --base ~/VirtualBox\ VMs/CentOS/CentOS.vbox --output INTER-Med
 ```
 
 
-## （参考）VirtualBox上でUbuntu Server 16.04.3 LTSをインストールする場合
+## （参考）VirtualBox上でUbuntu Server 18.04 LTSをインストールする場合
 
-- <https://www.ubuntu.com/download/server>からLTS版をダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <http://releases.ubuntu.com/xenial/SHA256SUMS>
+- <http://cdimage.ubuntu.com/releases/18.04/release/ubuntu-18.04-server-amd64.iso>からLTS版をダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <http://cdimage.ubuntu.com/releases/18.04/release/SHA256SUMS>
 - もしくはGPGでファイル署名を検証
+
+```
+$ shasum -a 256 ubuntu-18.04-server-amd64.iso 
+a7f5c7b0cdd0e9560d78f1e47660e066353bb8a79eb78d1fc3f4ea62a07e6cbc  ubuntu-18.04-server-amd64.iso
+```
 
 - 名前：Ubuntu Server
 - メモリーサイズ：1024MB
-- Language：日本語
-- Ubuntu Serverをインストール
-- 場所の選択：日本
-- キーボードの設定：Japanese
-- キーボードのレイアウト：Japanese
+- Language：English
+- Install Ubuntu Server
+- Select your location：Japan
+- Configure locales：en_US.UTF-8
+- Configure the keyboard：Japanese
 - ホスト名：inter-mediator-server
 - ユーザ名：developer
 - パスワード：********* (dist-docs/vm-for-trial/index.phpを参照)
-- ホームディレクトリを暗号化：いいえ
 - 時間帯：Asia/Tokyo
 - ディスクのパーティショニング：ガイド - ディスク全体を使い LVM をセットアップする
 - システムのインストール
 - HTTP プロキシの情報：空
 - システムのアップグレード：セキュリティアップデートを自動的にインストールする
-- インストールするソフトウェア：standard system utilities, OpenSSH server
+- インストールするソフトウェア：OpenSSH server
 - マスタブートレコードに GRUB ブートローダをインストール：はい
 
 ```
@@ -177,5 +181,5 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 - /etc/sshフォルダ内のファイルを更新
 
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server/Ubuntu\ Server.vbox --output INTER-Mediator-Server-Ubuntu-16.04.3.box
+$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server/Ubuntu\ Server.vbox --output INTER-Mediator-Server-Ubuntu-18.04.box
 ```
