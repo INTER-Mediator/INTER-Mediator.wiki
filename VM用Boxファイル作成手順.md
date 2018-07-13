@@ -1,37 +1,37 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 5.1.36をインストール
+## VirtualBox 5.1.38をインストール
 
 - <https://www.virtualbox.org/wiki/Download_Old_Builds_5_1>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.36/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.38/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-5.1.36-122089-OSX.dmg
-78f26bce6db90d39ccb080129864d48eb5f45e4522e992f440ec1da13358e245  VirtualBox-5.1.36-122089-OSX.dmg
+$ shasum -a 256 VirtualBox-5.1.38-122592-OSX.dmg 
+ab97de5855e4aa2804f4a6219d0e4f5b14795f40c9c07b3a61bf81cf2cef5ed9  VirtualBox-5.1.38-122592-OSX.dmg
 ```
 
-## Vagrant 2.0.4をインストール
+## Vagrant 2.1.2をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.0.4/vagrant_2.0.4_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.0.4/vagrant_2.0.4_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.1.2/vagrant_2.1.2_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.1.2/vagrant_2.1.2_SHA256SUMS.sig>
 
 ```
-$ gpg --verify vagrant_2.0.4_SHA256SUMS.sig vagrant_2.0.4_SHA256SUMS
-$ shasum -a 256 vagrant_2.0.4_x86_64.dmg
-105fb631d5ae29f9f01d9680f52ba31e63727fefd77f360df9e91a528c354d01  vagrant_2.0.4_x86_64.dmg
+$ gpg --verify vagrant_2.1.2_SHA256SUMS.sig vagrant_2.1.2_SHA256SUMS
+$ shasum -a 256 vagrant_2.1.2_x86_64.dmg 
+dd9cacd2d1fcf03e22343de9698f89c1547ab74cfb4a64b7deb8ed1b3e12bb16  vagrant_2.1.2_x86_64.dmg
 ```
 
-## VirtualBox上でAlpine Linux 3.7をインストール
+## VirtualBox上でAlpine Linux 3.8をインストール
 
 - <https://www.alpinelinux.org/downloads/>からstandard版をダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.7/releases/x86_64/alpine-standard-3.7.0-x86_64.iso.sha256>
+- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.8/releases/x86_64/alpine-standard-3.8.0-x86_64.iso.sha256>
 - もしくはGPGでファイル署名を検証
 
 ```
-$ gpg --verify alpine-standard-3.7.0-x86_64.iso.asc alpine-standard-3.7.0-x86_64.iso
-$ openssl sha256 alpine-standard-3.7.0-x86_64.iso
-SHA256(alpine-standard-3.7.0-x86_64.iso)= d0fb4b6ef56af0651e2cf398c201deb8e957907cb99421b1a6ade4d8d981b81a
+$ gpg --verify alpine-standard-3.8.0-x86_64.iso.asc alpine-standard-3.8.0-x86_64.iso
+$ openssl sha256 alpine-standard-3.8.0-x86_64.iso
+SHA256(alpine-standard-3.8.0-x86_64.iso)= 9da0f7c2dd8ea55a542b19150012f3fa4e94724eb67cb3777b8027a872e3cc30
 ```
 
 - 名前：Alpine Linux
@@ -51,7 +51,7 @@ New password: ********* (dist-docs/vm-for-trial/index.phpを参照)
 Retype password: *********
 Which timezone are you in? ('?' for list) [UTF] Japan
 HTTP/FTP proxy URL? (e.g. 'http://proxy:8080', or 'none') [none] 
-Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 27
+Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 7
 Which SSH server? ('openssh', 'dropbear', or 'none') [openssh] 
 Which NTP client to run ('busybox', 'openntpd', 'chrony', or 'none') [chrony] 
 Which disk(s) would you like to use? (or '?' for help or 'none') [none] sda
@@ -83,15 +83,15 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 ```
 $ sudo vi /etc/apk/repositories
 #/media/cdrom/apks
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.7/main
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.7/community
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.8/main
+http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.8/community
 http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/main
 http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/community
 http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/testing
 
 $ sudo apk update
 $ sudo apk upgrade
-$ sudo apk add --no-cache virtualbox-guest-additions virtualbox-guest-modules-virthardened
+$ sudo apk add --no-cache virtualbox-guest-additions virtualbox-guest-modules-vanilla
 $ sudo rc-update add virtualbox-guest-additions default
 $ sudo reboot
 ```
@@ -100,12 +100,13 @@ $ sudo reboot
 
 ```
 $ dmesg | grep vbox
+$ rm ~/.ash_history
 $ sudo poweroff
 ```
 
 ## boxファイルに変換
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.7.0.box
+$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.8.0.box
 ```
 
 ## （参考）VirtualBox上でCentOS 7.4をインストールする場合
