@@ -1,13 +1,13 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 5.1.38をインストール
+## VirtualBox 5.2.14をインストール
 
-- <https://www.virtualbox.org/wiki/Download_Old_Builds_5_1>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.1.38/SHA256SUMS>
+- <https://www.virtualbox.org/wiki/Downloads>からダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.2.14/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-5.1.38-122592-OSX.dmg 
-ab97de5855e4aa2804f4a6219d0e4f5b14795f40c9c07b3a61bf81cf2cef5ed9  VirtualBox-5.1.38-122592-OSX.dmg
+$ shasum -a 256 VirtualBox-5.2.14-123301-OSX.dmg 
+e376e024fb4c9cef24a6d5ea96e1b30fda9d9007ada0ee37870e0c8ef533e2b3  VirtualBox-5.2.14-123301-OSX.dmg
 ```
 
 ## Vagrant 2.1.2をインストール
@@ -51,7 +51,7 @@ New password: ********* (dist-docs/vm-for-trial/index.phpを参照)
 Retype password: *********
 Which timezone are you in? ('?' for list) [UTF] Japan
 HTTP/FTP proxy URL? (e.g. 'http://proxy:8080', or 'none') [none] 
-Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 7
+Enter mirror number (1-22) or URL to add (or r/f/e/done) [f] 1
 Which SSH server? ('openssh', 'dropbear', or 'none') [openssh] 
 Which NTP client to run ('busybox', 'openntpd', 'chrony', or 'none') [chrony] 
 Which disk(s) would you like to use? (or '?' for help or 'none') [none] sda
@@ -83,11 +83,11 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 ```
 $ sudo vi /etc/apk/repositories
 #/media/cdrom/apks
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.8/main
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/v3.8/community
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/main
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/community
-http://ftp.tsukuba.wide.ad.jp/Linux/alpine/edge/testing
+http://dl-cdn.alpinelinux.org/Linux/alpine/v3.8/main
+http://dl-cdn.alpinelinux.org/Linux/alpine/v3.8/community
+http://dl-cdn.alpinelinux.org/Linux/alpine/edge/main
+http://dl-cdn.alpinelinux.org/Linux/alpine/edge/community
+http://dl-cdn.alpinelinux.org/Linux/alpine/edge/testing
 
 $ sudo apk update
 $ sudo apk upgrade
