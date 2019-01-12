@@ -1,23 +1,26 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（201７-06-24更新）
+# INTER-Mediatorの方向性（2019-01-12更新）
 
 INTER-Mediator Directive Committee
 
 ## 重点開発課題
 
-### Ver.5.7（2017年末頃を予測）
-* データのフォーマット指定をクライアントサイトで実施
-* FileMaker Data APIを通じたFileMaker Serverの利用
-* Seleniumを利用したサンプルアプリケーションレベルでの統合テスト
+### Ver.5.x系列
+* Ver.5.xは安定版としてサポートを継続する。サポート期間は特に定めない
 
-### Ver.6（2018年前半を予測）
-* データベースから読み出す時のAJAX通信の非同期化
-* Validationに関して実装を見直して、クライアント及びサーバーの両方での適用
-* Node.jsベースのサーバーも稼働させ、Validation、クライアント間同期等に利用する
-* Legacy PHPのサポートをやめる（Ver.5.5以降のサポートとする）
-* ECMAScript 6の機能で実装を進める。ブラウザはPromiseの実装を必須とする
+### Ver.6（2019年前半を予測）
+* Internet Explorerをサポート対象から外す
+* PHP 5をサポート対象から外す
+* ECMAScript 6の機能で実装を進める。ブラウザはPromise, async/awaitの実装を必須とする
+* データベースから読み出す時のAJAX通信の非同期化[完了]
+* Validationに関して実装を見直して、クライアント及びサーバーの両方での適用[作業中]
+* Node.jsベースのサーバーも稼働させ、Validationに利用する[作業中]
+
+### Ver.6より後のバージョン
+* クライアント間同期をINTER-Mediator単体で稼働できるようにする
 * フィールド単位のUndo、エラー処理の洗練化、読み出し時のフィールド制約
+* Seleniumを利用したサンプルアプリケーションレベルでの統合テスト
 
 ## 重点的に取り組むコミュニティ活動
 
@@ -35,25 +38,27 @@ INTER-Mediator Directive Committee
 * WebクライアントのUIをGUIで簡単に作成できるツールを追加する
 
 ==========
-# Direction of INTER-Mediator (Updated at 2016-06-24)
+# Direction of INTER-Mediator (Updated at 2019-01-12)
 
 INTER-Mediator Directive Committee
 
 ## Focusing Points in Development
 
-### Ver.5.7 (expected at the end of 2017 or around)
-* Data formatting on the client side with data-im-format attribute.
-* FileMaker Server can be accessed via FileMaker Data API
-* Integration test code for sample applications with Selenium.
+### Ver.5.x Series
+* Ver.5.x Series are going to continue to development as the stable version. We don't set he termination date.
 
-### After Ver.6 (expected in the middle of 2018 or around)
+### Ver.6 (expected in the middle of 2019 or around)
+* Internet Explorer is going to be out of supporting browsers.
+* PHP 5 is going to be out of supporting environments.
+* JapaScript codes follows ECMAScript 6, and browsers should support Promise and await/async. 
+* [Done] Asynchronies the communication between client and server on reading.
+* [Working] Improve the implementation about the validation as both client and server side.
+* [Working] Node.js server is introduced alone with PHP components.
 
-* Asynchronies the communication between client and server on reading.
-* Improve the implementation about the validation as both client and server side.
-* Node.js server is introduced alone with PHP components.
-* Legacy PHPs are eliminated. Minimum is PHP 5.5.
-* JapaScript codes follows ECMAScript 6, and browsers should support Promise. 
+### After Ver.6
+* Synchronization with multiple clients works within INTER-Mediator, and no other services.
 * Undo within each UI components, customizable error handling, adding field information in query access.
+* Integration testing with Selenium for sample applications.
 
 ## Focusing Points in Community
 
