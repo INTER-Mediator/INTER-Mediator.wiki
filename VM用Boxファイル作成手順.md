@@ -1,25 +1,25 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 5.2.14をインストール
+## VirtualBox 6.0.2をインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/5.2.14/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.0.2/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-5.2.14-123301-OSX.dmg 
-e376e024fb4c9cef24a6d5ea96e1b30fda9d9007ada0ee37870e0c8ef533e2b3  VirtualBox-5.2.14-123301-OSX.dmg
+$ shasum -a 256 VirtualBox-6.0.2-128162-OSX.dmg 
+213f8693567260ee542b433077414b93b1faa258677f6476ad6d0d79c6f138fd  VirtualBox-6.0.2-128162-OSX.dmg
 ```
 
-## Vagrant 2.1.2をインストール
+## Vagrant 2.2.3をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.1.2/vagrant_2.1.2_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.1.2/vagrant_2.1.2_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.3/vagrant_2.2.3_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.3/vagrant_2.2.3_SHA256SUMS.sig>
 
 ```
-$ gpg --verify vagrant_2.1.2_SHA256SUMS.sig vagrant_2.1.2_SHA256SUMS
-$ shasum -a 256 vagrant_2.1.2_x86_64.dmg 
-dd9cacd2d1fcf03e22343de9698f89c1547ab74cfb4a64b7deb8ed1b3e12bb16  vagrant_2.1.2_x86_64.dmg
+$ gpg --verify vagrant_2.2.3_SHA256SUMS.sig vagrant_2.2.3_SHA256SUMS
+$ shasum -a 256 vagrant_2.2.3_x86_64.dmg
+d6f68ed8d69d6465e13ab668542bacc9a1752cf60f47464fa46604c147c81be4  vagrant_2.2.3_x86_64.dmg
 ```
 
 ## VirtualBox上でAlpine Linux 3.8をインストール
