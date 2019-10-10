@@ -1,37 +1,39 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-## VirtualBox 6.0.4をインストール
+更新日：2019/10/04
+
+## VirtualBox 6.0.12をインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.0.4/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.0.12/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-6.0.4-128413-OSX.dmg 
-06d989b5717942ed5c48a3e26277885e69a3f341e459236208d01807d25dcb76  VirtualBox-6.0.4-128413-OSX.dmg
+$ shasum -a 256 VirtualBox-6.0.12-133076-OSX.dmg 
+b5026f049d8b8c9f5a0afe8f98a9cb8595edc70f63d98302d957d9da5555848a  VirtualBox-6.0.12-133076-OSX.dmg
 ```
 
-## Vagrant 2.2.4をインストール
+## Vagrant 2.2.5をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.4/vagrant_2.2.4_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.4/vagrant_2.2.4_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.5/vagrant_2.2.5_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.5/vagrant_2.2.5_SHA256SUMS.sig>
 
 ```
-$ gpg --verify vagrant_2.2.4_SHA256SUMS.sig vagrant_2.2.4_SHA256SUMS
-$ shasum -a 256 vagrant_2.2.4_x86_64.dmg
-a09a2f0fb3fcbd4cfb41c7812c01605173f64056449c3dbcc513b4211e9c1e8d  vagrant_2.2.4_x86_64.dmg
+$ gpg --verify vagrant_2.2.5_SHA256SUMS.sig vagrant_2.2.5_SHA256SUMS
+$ shasum -a 256 vagrant_2.2.5_x86_64.dmg 
+147b795b9df57ae9d88b97a41eb4328d2dc72a86f82b6d8f1d3d9958109b3a23  vagrant_2.2.5_x86_64.dmg
 ```
 
-## VirtualBox上でAlpine Linux 3.9をインストール
+## VirtualBox上でAlpine Linux 3.10をインストール
 
 - <https://www.alpinelinux.org/downloads/>からstandard版をダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.9/releases/x86_64/alpine-standard-3.9.2-x86_64.iso.sha256>
+- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.10/releases/x86_64/alpine-standard-3.10.2-x86_64.iso.sha256>
 - もしくはGPGでファイル署名を検証
 
 ```
-$ gpg --verify alpine-standard-3.9.2-x86_64.iso.asc alpine-standard-3.9.2-x86_64.iso
-$ openssl sha256 alpine-standard-3.9.2-x86_64.iso
-SHA256(alpine-standard-3.9.2-x86_64.iso)= 3f4b44ced687218b0a29ac561b4cd35cb604bd1ef4c7c6e26beb5b844a5544e5
+$ gpg --verify alpine-standard-3.10.2-x86_64.iso.asc alpine-standard-3.10.2-x86_64.iso
+$ openssl sha256 alpine-standard-3.10.2-x86_64.iso
+SHA256(alpine-standard-3.10.2-x86_64.iso)= a962e080a51d1114896f1a403142eb217052963e48e85e149e365e502d70bcf2
 ```
 
 - 名前：Alpine Linux
@@ -83,8 +85,8 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 ```
 $ sudo vi /etc/apk/repositories
 #/media/cdrom/apks
-http://dl-cdn.alpinelinux.org/Linux/alpine/v3.9/main
-http://dl-cdn.alpinelinux.org/Linux/alpine/v3.9/community
+http://dl-cdn.alpinelinux.org/Linux/alpine/v3.10/main
+http://dl-cdn.alpinelinux.org/Linux/alpine/v3.10/community
 #http://dl-cdn.alpinelinux.org/Linux/alpine/edge/main
 #http://dl-cdn.alpinelinux.org/Linux/alpine/edge/community
 #http://dl-cdn.alpinelinux.org/Linux/alpine/edge/testing
@@ -106,7 +108,7 @@ $ sudo poweroff
 
 ## boxファイルに変換
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.9.2.box
+$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.10.2.box
 ```
 
 ## （参考）VirtualBox上でCentOS 7.4をインストールする場合
