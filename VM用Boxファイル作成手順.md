@@ -1,15 +1,15 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-更新日：2019/10/04
+更新日：2019/10/19
 
-## VirtualBox 6.0.12をインストール
+## VirtualBox 6.0.14をインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.0.12/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.0.14/SHA256SUMS>
 
 ```
-$ shasum -a 256 VirtualBox-6.0.12-133076-OSX.dmg 
-b5026f049d8b8c9f5a0afe8f98a9cb8595edc70f63d98302d957d9da5555848a  VirtualBox-6.0.12-133076-OSX.dmg
+% shasum -a 256 VirtualBox-6.0.14-133895-OSX.dmg 
+ea3ebf2457908495128178f9b6676a77b120fa7878fd626d2baf0a8c45921370  VirtualBox-6.0.14-133895-OSX.dmg
 ```
 
 ## Vagrant 2.2.5をインストール
