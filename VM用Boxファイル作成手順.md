@@ -1,27 +1,27 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-更新日：2019/10/19
+更新日：2020/05/04
 
-## VirtualBox 6.0.14をインストール
+## VirtualBox 6.1.6をインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.0.14/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.1.6/SHA256SUMS>
 
 ```
-% shasum -a 256 VirtualBox-6.0.14-133895-OSX.dmg 
-ea3ebf2457908495128178f9b6676a77b120fa7878fd626d2baf0a8c45921370  VirtualBox-6.0.14-133895-OSX.dmg
+% shasum -a 256 VirtualBox-6.1.6-137129-OSX.dmg 
+429ef5cfbd3bf8f59739777ed2a8dd227b5421f48051358e01761fc759dd18f6  VirtualBox-6.1.6-137129-OSX.dmg
 ```
 
-## Vagrant 2.2.5をインストール
+## Vagrant 2.2.7をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.5/vagrant_2.2.5_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.5/vagrant_2.2.5_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.7/vagrant_2.2.7_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.7/vagrant_2.2.7_SHA256SUMS.sig>
 
 ```
-$ gpg --verify vagrant_2.2.5_SHA256SUMS.sig vagrant_2.2.5_SHA256SUMS
-$ shasum -a 256 vagrant_2.2.5_x86_64.dmg 
-147b795b9df57ae9d88b97a41eb4328d2dc72a86f82b6d8f1d3d9958109b3a23  vagrant_2.2.5_x86_64.dmg
+% gpg --verify vagrant_2.2.7_SHA256SUMS.sig vagrant_2.2.7_SHA256SUMS
+% shasum -a 256 vagrant_2.2.7_x86_64.dmg
+45472731bde1df0bf2e0e0cf1ee460e2851c920d8b7b8af939e41156515cf49c  vagrant_2.2.7_x86_64.dmg
 ```
 
 ## VirtualBox上でAlpine Linux 3.10をインストール
@@ -111,15 +111,15 @@ $ sudo poweroff
 $ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.10.2.box
 ```
 
-## （参考）VirtualBox上でCentOS 7.4をインストールする場合
+## （参考）VirtualBox上でCentOS 7.8をインストールする場合
 
-- <http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-1708.iso>からLTS版をダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://lists.centos.org/pipermail/centos-announce/2017-September/022532.html>
+- <http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-2003.iso>からLTS版をダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://lists.centos.org/pipermail/centos-announce/2020-April/035696.html>
 - もしくはGPGでファイル署名を検証
 
 ```
-$ shasum -a 256 CentOS-7-x86_64-Minimal-1708.iso 
-bba314624956961a2ea31dd460cd860a77911c1e0a56e4820a12b9c5dad363f5  CentOS-7-x86_64-Minimal-1708.iso
+% shasum -a 256 CentOS-7-x86_64-Minimal-2003.iso 
+659691c28a0e672558b003d223f83938f254b39875ee7559d1a4a14c79173193  CentOS-7-x86_64-Minimal-2003.iso
 ```
 
 - 名前：CentOS
@@ -141,7 +141,7 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 - /etc/sshフォルダ内のファイルを更新
 
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/CentOS/CentOS.vbox --output INTER-Mediator-Server-CentOS-7.4.box
+$ vagrant package --base ~/VirtualBox\ VMs/CentOS/CentOS.vbox --output INTER-Mediator-Server-CentOS-7.8.box
 ```
 
 
