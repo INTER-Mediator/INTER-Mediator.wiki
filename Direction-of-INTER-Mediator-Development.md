@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2020-11-22更新）
+# INTER-Mediatorの方向性（2020-11-29更新）
 
 INTER-Mediator Directive Committee
 
@@ -31,7 +31,7 @@ INTER-Mediator Directive Committee
 
 ## 最近に終了しているバージョン
 
-### Ver.6（2020-11-21）
+### Ver.6（2020-11-29）
 
 * データベースから読み出す時のAJAX通信の非同期化し、クライアントとサーバー間の通信は全て非同期になった
 * PHP 5をサポート対象から外し、PHP 7以降がサーバー側の要件となったが、事実上、PHP 7.1以降となる
@@ -53,7 +53,7 @@ INTER-Mediator Directive Committee
 * Ver.5.xは安定版としてサポートを継続する。サポート期間は特に定めない
 
 ==========
-# Direction of INTER-Mediator (Updated at 2020-11-22)
+# Direction of INTER-Mediator (Updated at 2020-11-29)
 
 INTER-Mediator Directive Committee
 
@@ -84,7 +84,7 @@ Enable client-to-client synchronization to run on INTER-Mediator alone (Pusher i
 
 ## Recently Completed Versions
 
-### Ver.6 (2020-11-21)
+### Ver.6 (2020-11-29)
 
 * AJAX communication when reading from the database is asynchronous, and all communication between the client and server is asynchronous.
 * PHP 5 was removed from supported platforms, and PHP 7 or later became a server-side requirement, but in effect it will be PHP 7.1 or later.
