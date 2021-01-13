@@ -1,1 +1,2 @@
-Welcome to the INTER-Mediator wiki!
+* [Direction of INTER Mediator Development](https://github.com/INTER-Mediator/INTER-Mediator/wiki/Direction-of-INTER-Mediator-Development)
+* [About The Version Notation of INTER Mediator](https://github.com/INTER-Mediator/INTER-Mediator/wiki/About-The-Version-Notation-of-INTER-Mediator)
