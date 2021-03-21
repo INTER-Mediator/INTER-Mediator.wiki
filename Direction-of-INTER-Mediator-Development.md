@@ -42,7 +42,7 @@ INTER-Mediator Directive Committee
 * Ver.5.xは安定版としてサポートを継続する。サポート期間は特に定めない
 
 ==========
-# Direction of INTER-Mediator (Updated at 2020-11-29)
+# Direction of INTER-Mediator (Updated at 2021-02-21)
 
 INTER-Mediator Directive Committee
 
