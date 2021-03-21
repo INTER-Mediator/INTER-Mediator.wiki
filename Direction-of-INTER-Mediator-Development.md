@@ -8,6 +8,7 @@ INTER-Mediator Directive Committee
 
 ### Ver.8以降の取り組み予定
 
+* トライアルVMに相当するものを、Dockerで用意できるようにする
 * バッチ処理の定義をできるようにする
 * フィールド単位のUndo
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
@@ -50,6 +51,7 @@ INTER-Mediator Directive Committee
 
 ### Plan of Efforts after Ver.8
 
+* Works on Docker easily for replacement of Trial VM
 * Allows you to define batch processing
 * Undo per field
 * Make web services and microservices available as data sources
