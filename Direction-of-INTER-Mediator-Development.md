@@ -1,26 +1,10 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2020-11-29更新）
+# INTER-Mediatorの方向性（2021-02-21更新）
 
 INTER-Mediator Directive Committee
 
-## バージョン表記について
-　Ver.6-devまでは、バージョン番号と開発中を示すdevの表記を行っていましたが、このバージョン表記ではいつもdevになるということと、開発の実態にバージョン記述が合っていない側面があり、問題であると考えていました。そこで、バージョン表記についての変更を行うこととしました。
-
-　まず、オープンソースプロジェクトは「常に開発中」であるとも言えるので、devの表記は行いません。また、「Ver.Xリリース！」という言い方は、おそらく多くの方が機能の実装を終えて品質を一定以上に揃えているという期待があると思われますが、現実には開発リソースの問題で残念ながら期待される水準までのエンジニアリングを施すことはできていません。
-
-　常に開発中であり、実装中であることを踏まえて、ある機能の実装を開始したところでバージョン番号をアップさせます。そして、Ver.6以降はバージョン番号を整数にします。レポジトリのタグは、新たなバージョンに移行する直前のコミットに割り当てることとします。
-
-　例えば、「Version 13」は、Ver.12に新たな機能を追加している作業中であることを示します。その機能実装が一段落し、次の機能実装に入るとタグを設定して、「Version 14」に移行します。
-バージョン番号の付け方と対処について、以上のように変更を行います。あるバージョンに関して1つのバイナリがあるという状況は、実態にそぐわないと考えての変更です。レポジトリが常に変動するのはこれまでと変わりません。
-
-　これまでとの大きな違いとして、当面は特定バージョンのVMの配布を行わないことにしました。つまり、Ver.6のVMはINTER-Mediatorのサイトでの配布は行わない予定です。従来はIntelベースのLinuxのVMで概ねWindows/Macでの試用が簡単にできましたが、MacではAppleシリコン移行という大きな変革が始まろうとしており、「VMで手軽に試用」という状況かどうかは微妙になりつつあります。一旦、Ver.6以降はVMの配布をやめます。Intelプラットフォーム向けのVMはレポジトリから簡単に作成できるので、VMが必要な方は現状のレポジトリをベースに作成してください（[VMを自分で作成して起動する](https://inter-mediator.info/ja/for-novices/vm.html#section005)）。
-
 ## 今後の開発課題
-
-### Ver.7のターゲット
-
-* クライアント間同期をINTER-Mediator単体で稼働できるようにする（Ver.6ではPusherの実装を一旦取り除いている）
 
 ### Ver.8以降の取り組み予定
 
@@ -30,6 +14,11 @@ INTER-Mediator Directive Committee
 * Seleniumを利用したサンプルアプリケーションレベルでの統合テスト
 
 ## 最近に終了しているバージョン
+
+### Ver.7（2021-03-20）
+
+* クライアント間同期をINTER-Mediator単体で稼働できるようにする（Ver.6ではPusherの実装を一旦取り除いている）
+* CSV/TSVファイルのアップロードとレコードの追加
 
 ### Ver.6（2020-11-29）
 
@@ -57,23 +46,7 @@ INTER-Mediator Directive Committee
 
 INTER-Mediator Directive Committee
 
-## About The Version Notation
-
-Until Ver.6-dev, the version number and dev indicating that it was under development were written as the version notation, but this becomes dev at anytime, and there is an aspect that the version description does not match the actual state of development. I thought it was a problem. Therefore, we decided to change the version notation.
-
-First of all, since it can be said that an open source project is "always under development", dev is not described. Also, the phrase "Ver.X released!" Is probably expected to mean that many people have finished implementing the functions and the quality is above a certain level, but in reality it is a matter of development resources. Unfortunately, we have not been able to engineer to the expected level.
-
-Based on the fact that it is always under development and is being implemented, we will increase the version number when we start implementing a certain function. And, after Ver.6, the version number is just an integer. The repository tag will be assigned to the commit just before migrating to the new version.
-
-For example, "Version 13" indicates that we are in the process of adding new functions to Ver.12. When the function implementation is completed and the next function implementation is started, the tag is set and it moves to "Version 14". Make the above changes regarding the version numbering method and countermeasures. The situation where there is one binary for a version is a change that seems unrealistic. The repository is constantly changing.
-
-The big difference from the past is that we have decided not to distribute a specific version of VM for the time being. In other words, the Ver.6 VM will not be distributed on the INTER-Mediator site. In the past, it was easy to try on Windows / Mac with Intel-based Linux VM, but with Mac, a big change called Apple silicon migration is about to begin, and whether it is a situation of "easy trial with VM" It's becoming more subtle. Once Ver.6 or later, we will stop distributing VMs. You can easily create a VM for the Intel platform from the repository, so if you need a VM, create it based on the current repository ([Create and Start the VM Yourself(Japanese)](https://inter-mediator.info/ja/for-novices/vm.html#section005))
-
 ## Future Development Plans
-
-### Target to the Ver.7
-
-Enable client-to-client synchronization to run on INTER-Mediator alone (Pusher implementation has been removed in Ver.6)
 
 ### Plan of Efforts after Ver.8
 
@@ -83,6 +56,11 @@ Enable client-to-client synchronization to run on INTER-Mediator alone (Pusher i
 * Sample application level integration testing with Selenium
 
 ## Recently Completed Versions
+
+### Ver.7 (2021-03-20)
+
+* Enable client-to-client synchronization to run on INTER-Mediator alone (Pusher implementation has been removed in Ver.6)
+* Uploading CSV/TSV file and adding records for each line.
 
 ### Ver.6 (2020-11-29)
 
