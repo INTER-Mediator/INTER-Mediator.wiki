@@ -51,11 +51,11 @@ INTER-Mediator Directive Committee
 
 ### Plan of Efforts after Ver.8
 
-* Works on Docker easily for replacement of Trial VM
-* Allows you to define batch processing
+* To be able to prepare the equivalent of a trial VM with Docker
+* Enabling the definition of batch processing
 * Undo per field
-* Make web services and microservices available as data sources
-* Sample application level integration testing with Selenium
+* Enabling the use of web services and microservices as data sources
+* Integrated testing at the sample application level using Selenium
 
 ## Recently Completed Versions
 
