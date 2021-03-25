@@ -6,6 +6,10 @@ INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
+### Ver.8での重点目標
+
+* 認証に関する部分でのSHA-1の利用箇所をSHA-2に移行する。ただし、従来のハッシュ値を使えるようにしつつ、新たにハッシュ生成する場合はSHA-2になるような工夫を行う。
+
 ### Ver.8以降の取り組み予定
 
 * トライアルVMに相当するものを、Dockerで用意できるようにする
@@ -48,6 +52,10 @@ INTER-Mediator Directive Committee
 INTER-Mediator Directive Committee
 
 ## Future Development Plans
+
+### Plan of Efforts for Ver.8
+
+* On the authenticating process, SHA-1 hash exists. It has to move to SHA-2, and also have the interoperability of both hash algorithm.
 
 ### Plan of Efforts after Ver.8
 
