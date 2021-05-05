@@ -1,6 +1,6 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-更新日：2021/01/31
+更新日：2021/05/05
 
 ## VirtualBox 6.1.18をインストール
 
@@ -12,28 +12,27 @@
 baaf9baa0a70bdfb7d878eabc27ac56d8534dbac12913c01842f8fb2aa3444d4  VirtualBox-6.1.18-142142-OSX.dmg
 ```
 
-## Vagrant 2.2.14をインストール
+## Vagrant 2.2.16をインストール
 
 - <https://www.vagrantup.com/downloads.html>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.14/vagrant_2.2.14_SHA256SUMS>
-- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.14/vagrant_2.2.14_SHA256SUMS.sig>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://releases.hashicorp.com/vagrant/2.2.16/vagrant_2.2.16_SHA256SUMS>
+- checksumファイルをGPGでファイル署名を検証 <https://releases.hashicorp.com/vagrant/2.2.16/vagrant_2.2.16_SHA256SUMS.sig>
 
 ```
-% gpg --verify vagrant_2.2.14_SHA256SUMS.sig vagrant_2.2.14_SHA256SUMS
-% shasum -a 256 vagrant_2.2.14_x86_64.dmg
-76b849b26e6d6187a7829212b05545d3b424e05f1bcd0f7163da1e5117084fa6  vagrant_2.2.14_x86_64.dmg
+% shasum -a 256 vagrant_2.2.16_x86_64.dmg
+607ae066173438da8314c3f050d7e2b65aa08877109b9cd2341c83743d460e42  vagrant_2.2.16_x86_64.dmg
 ```
 
-## VirtualBox上でAlpine Linux 3.10をインストール
+## VirtualBox上でAlpine Linux 3.13をインストール
 
 - <https://www.alpinelinux.org/downloads/>からstandard版をダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <http://dl-cdn.alpinelinux.org/alpine/v3.10/releases/x86_64/alpine-standard-3.10.2-x86_64.iso.sha256>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://dl-cdn.alpinelinux.org/alpine/v3.13/releases/x86_64/alpine-standard-3.13.5-x86_64.iso.sha256>
 - もしくはGPGでファイル署名を検証
 
 ```
-$ gpg --verify alpine-standard-3.10.2-x86_64.iso.asc alpine-standard-3.10.2-x86_64.iso
-$ openssl sha256 alpine-standard-3.10.2-x86_64.iso
-SHA256(alpine-standard-3.10.2-x86_64.iso)= a962e080a51d1114896f1a403142eb217052963e48e85e149e365e502d70bcf2
+$ gpg --verify alpine-standard-3.13.5-x86_64.iso.asc alpine-standard-3.13.5-x86_64.iso
+% openssl sha256 alpine-standard-3.13.5-x86_64.iso
+SHA256(alpine-standard-3.13.5-x86_64.iso)= 61ff66f31276738f18508143ea082a831beca160ad1be8fc07e0cf1e31828aa5
 ```
 
 - 名前：Alpine Linux
@@ -47,18 +46,18 @@ Select variant [] jp
 Enter system hostname (short form, e.g. 'foo') [localhost] inter-mediator-server
 Which one do you want to initialize? (or '?' or 'done') [eth0] 
 Ip address for eth0? (or 'dhcp', 'none', '?') [dhcp] 
-Do you want to do any manual network configuration? [no] 
+Do you want to do any manual network configuration? (y/n) [n] 
 Changing password for root
 New password: ********* (dist-docs/vm-for-trial/index.phpを参照)
 Retype password: *********
 Which timezone are you in? ('?' for list) [UTF] Japan
 HTTP/FTP proxy URL? (e.g. 'http://proxy:8080', or 'none') [none] 
 Which NTP client to run ('busybox', 'openntpd', 'chrony', or 'none') [chrony] 
-Enter mirror number (1-43) or URL to add (or r/f/e/done) [f] 1
+Enter mirror number (1-43) or URL to add (or r/f/e/done) [1] 1
 Which SSH server? ('openssh', 'dropbear', or 'none') [openssh] 
 Which disk(s) would you like to use? (or '?' for help or 'none') [none] sda
 How would you like to use it? ('sys', 'data', 'lvm' or '?' for help) [?] sys
-WARNING: Erase the above disk(s) and continue? [y/N] y
+WARNING: Erase the above disk(s) and continue? (y/n) [n] y
 
 # poweroff
 ```
@@ -85,15 +84,15 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 ```
 $ sudo vi /etc/apk/repositories
 #/media/cdrom/apks
-http://dl-cdn.alpinelinux.org/Linux/alpine/v3.10/main
-http://dl-cdn.alpinelinux.org/Linux/alpine/v3.10/community
+http://dl-cdn.alpinelinux.org/Linux/alpine/v3.13/main
+http://dl-cdn.alpinelinux.org/Linux/alpine/v3.13/community
 #http://dl-cdn.alpinelinux.org/Linux/alpine/edge/main
 #http://dl-cdn.alpinelinux.org/Linux/alpine/edge/community
 #http://dl-cdn.alpinelinux.org/Linux/alpine/edge/testing
 
 $ sudo apk update
 $ sudo apk upgrade
-$ sudo apk add --no-cache virtualbox-guest-additions virtualbox-guest-modules-vanilla
+$ sudo apk add --no-cache virtualbox-guest-additions
 $ sudo rc-update add virtualbox-guest-additions default
 $ sudo reboot
 ```
@@ -108,7 +107,7 @@ $ sudo poweroff
 
 ## boxファイルに変換
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.10.2.box
+$ vagrant package --base ~/VirtualBox\ VMs/Alpine\ Linux/Alpine\ Linux.vbox --output INTER-Mediator-Server-Alpine-Linux-3.13.5.box
 ```
 
 ## （参考）VirtualBox上でCentOS 7.8をインストールする場合
