@@ -1,15 +1,15 @@
 # INTER-Mediator-Server VM用Boxファイル作成手順
 
-更新日：2021/05/05
+更新日：2021/06/29
 
-## VirtualBox 6.1.18をインストール
+## VirtualBox 6.1.22をインストール
 
 - <https://www.virtualbox.org/wiki/Downloads>からダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.1.18/SHA256SUMS>
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://www.virtualbox.org/download/hashes/6.1.22/SHA256SUMS>
 
 ```
-% shasum -a 256 VirtualBox-6.1.18-142142-OSX.dmg
-baaf9baa0a70bdfb7d878eabc27ac56d8534dbac12913c01842f8fb2aa3444d4  VirtualBox-6.1.18-142142-OSX.dmg
+% shasum -a 256 VirtualBox-6.1.22-144080-OSX.dmg
+c0dd1d731b12bf6d867ef09b02b8926652a54c0d451e524c655b1e74bd77b4b7  VirtualBox-6.1.22-144080-OSX.dmg
 ```
 
 ## Vagrant 2.2.16をインストール
@@ -146,13 +146,13 @@ $ vagrant package --base ~/VirtualBox\ VMs/CentOS/CentOS.vbox --output INTER-Med
 
 ## （参考）VirtualBox上でUbuntu Server 18.04 LTSをインストールする場合
 
-- <http://cdimage.ubuntu.com/releases/18.04/release/ubuntu-18.04-server-amd64.iso>からLTS版をダウンロード
-- ダウンロードしたファイルのSHA256 checksumも確認 <http://cdimage.ubuntu.com/releases/18.04/release/SHA256SUMS>
+- <http://cdimage.ubuntu.com/releases/18.04/release/>からLTS版（64-bit PC (AMD64) server install image）をダウンロード
+- ダウンロードしたファイルのSHA256 checksumも確認 <https://cdimage.ubuntu.com/releases/18.04/release/SHA256SUMS>
 - もしくはGPGでファイル署名を検証
 
 ```
-$ shasum -a 256 ubuntu-18.04-server-amd64.iso 
-a7f5c7b0cdd0e9560d78f1e47660e066353bb8a79eb78d1fc3f4ea62a07e6cbc  ubuntu-18.04-server-amd64.iso
+% shasum -a 256 ubuntu-18.04.5-server-amd64.iso
+8c5fc24894394035402f66f3824beb7234b757dd2b5531379cb310cedfdf0996  ubuntu-18.04.5-server-amd64.iso
 ```
 
 - 名前：Ubuntu Server
@@ -183,5 +183,5 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 - /etc/sshフォルダ内のファイルを更新
 
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server/Ubuntu\ Server.vbox --output INTER-Mediator-Server-Ubuntu-18.04.box
+$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server\ 18.04\ LTS/Ubuntu\ Server\ 18.04\ LTS.vbox --output INTER-Mediator-Server-Ubuntu-18.04.5.box
 ```
