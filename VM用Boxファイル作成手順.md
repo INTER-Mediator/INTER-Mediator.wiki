@@ -183,5 +183,5 @@ developer   ALL=(ALL)   NOPASSWD:ALL
 - /etc/sshフォルダ内のファイルを更新
 
 ```
-$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server\ 18.04\ LTS/Ubuntu\ Server\ 18.04\ LTS.vbox --output INTER-Mediator-Server-Ubuntu-18.04.5.box
+$ vagrant package --base ~/VirtualBox\ VMs/Ubuntu\ Server/Ubuntu\ Server.vbox --output INTER-Mediator-Server-Ubuntu-18.04.5.box
 ```
