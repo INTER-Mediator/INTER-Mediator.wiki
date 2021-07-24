@@ -1,16 +1,12 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2021-02-21更新）
+# INTER-Mediatorの方向性（2021-07-24更新）
 
 INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.8での重点目標
-
-* 認証に関する部分でのSHA-1の利用箇所をSHA-2に移行する。ただし、従来のハッシュ値を使えるようにしつつ、新たにハッシュ生成する場合はSHA-2になるような工夫を行う。
-
-### Ver.8以降の取り組み予定
+### Ver.9以降の取り組み予定（重点項目は未定）
 
 * トライアルVMに相当するものを、Dockerで用意できるようにする
 * バッチ処理の定義をできるようにする
@@ -19,6 +15,13 @@ INTER-Mediator Directive Committee
 * Seleniumを利用したサンプルアプリケーションレベルでの統合テスト
 
 ## 最近に終了しているバージョン
+
+### Ver.8(2021-07-22)
+
+* 認証に関する部分でのSHA-1の利用箇所をSHA-2に移行
+* 従来のハッシュ値を使えるようにしつつ、新たにハッシュ生成する場合はSHA-2になる仕組みも導入
+* 認証のクレデンシャル情報を、http-onlyのクッキーに記録するようにした
+* SAML認証を可能にした（SimpleSAMLphpを利用）
 
 ### Ver.7（2021-03-20）
 
@@ -53,11 +56,7 @@ INTER-Mediator Directive Committee
 
 ## Future Development Plans
 
-### Plan of Efforts for Ver.8
-
-* On the authenticating process, SHA-1 hash exists. It has to move to SHA-2, and also have the interoperability of both hash algorithm.
-
-### Plan of Efforts after Ver.8
+### Plan of Efforts after Ver.9
 
 * To be able to prepare the equivalent of a trial VM with Docker
 * Enabling the definition of batch processing
@@ -66,6 +65,13 @@ INTER-Mediator Directive Committee
 * Integrated testing at the sample application level using Selenium
 
 ## Recently Completed Versions
+
+### Ver.8(2021-07-22)
+
+* The hash algorithm for authentication uses SHA-2 instead of SHA-1. 
+* As far as the hash operations go, the interoperability has for working existing applications.
+* The credential of authentication stores http-only cookies on client.
+* SAML authentication with SimpleSAMLphp.
 
 ### Ver.7 (2021-03-20)
 
