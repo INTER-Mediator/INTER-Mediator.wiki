@@ -19,7 +19,7 @@ INTER-Mediator Directive Committee
 ### Ver.9(2022-01-31?)
 
 * PHPでのデータベース処理を容易に記述できるようにするProxy_ExtSupportトレイトを導入（[アドバイザクラスを作りやすく、及び、最近の修正から](https://presen.msyk.net/im-2201/projector/slide.html)）、加えてDB\Proxyクラスでトランザクション（Commit/Rollback）に対応
-* LDAP認証、ネイティブ認証の仕組みを取り除いた。LDAPサーバを利用して認証したい場合は、SAML認証を利用する。これに伴い、SAML認証についてのマニュアルテスト結果を[レポジトリに記録]( https://github.com/INTER-Mediator/INTER-Mediator/spec/Manual-Tests/SAML-Test.md)するようにした
+* LDAP認証、ネイティブ認証の仕組みを取り除いた。LDAPサーバを利用して認証したい場合は、SAML認証を利用する。これに伴い、SAML認証についてのマニュアルテスト結果を[レポジトリに記録]( https://github.com/INTER-Mediator/INTER-Mediator/tree/master/spec/Manual-Tests/SAML-Test.md)するようにした
 * composerによってINTER-Mediatorをインストールできるようにした。INTER-Mediatorを使ったアプリケーションには、INTER-Mediatorを含めないでも良くなった。[トライアルセット](https://github.com/INTER-Mediator/IMApp_Trial)や[ハンズオンで作るBBS](https://github.com/INTER-Mediator/IMApp_SimpleBBS)を、アプリケーションの一例として公開している。
 * クロステーブルで、行や列の合計を自動的に計算して表示できるようにした
 * エラーメッセージ、デバッグメッセージに加え、警告メッセージを扱えるようにした。警告メッセージはログに表示されるとともに、ユーザにはダイアログボックスで通知される
@@ -77,7 +77,7 @@ INTER-Mediator Directive Committee
 ### Ver.9(2022-01-31?)
 
 * Introduced the DB\Proxy_ExtSupport trait for creating db operations on PHP ([Easier coding in Advicor Class, Also Latest Updates](https://presen.msyk.net/im-2201/projector/slide.html)）, and the DB\Proxy class supports the transaction (Commit/Rollback).
-* Eliminated the LDAP and Native Authentications. If you require to authenticate with LDAP server, you can use the SAML features. The result of manual testing with SAML features recorded on [the file]( https://github.com/INTER-Mediator/INTER-Mediator/spec/Manual-Tests/SAML-Test.md) within this repository
+* Eliminated the LDAP and Native Authentications. If you require to authenticate with LDAP server, you can use the SAML features. The result of manual testing with SAML features recorded on [the file]( https://github.com/INTER-Mediator/INTER-Mediator/tree/master/spec/Manual-Tests/SAML-Test.md) within this repository
 * INTER-Mediator can be installed from composer. You can create the application without any INTER-Mediator files. [Trial Set](https://github.com/INTER-Mediator/IMApp_Trial) and [Simple BBS in Hands-on Session](https://github.com/INTER-Mediator/IMApp_SimpleBBS) are examples of INTER-Mediator-based application.
 * You can add the summary line and column on the cross table.
 * Adding to error and debug messages, the warning message is introduced. It will be logging and show on dialog box.
