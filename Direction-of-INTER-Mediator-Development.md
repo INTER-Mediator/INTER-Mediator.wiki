@@ -13,6 +13,7 @@ INTER-Mediator Directive Committee
 * フィールド単位のUndo
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
 * Seleniumを利用したサンプルアプリケーションレベルでの統合テスト（一部はCircleCIで稼働中）
+* Swiftmailerが開発を終了しているので、symfony/mailerベースでのメール送信機能に移行する
 
 ## 最近に終了しているバージョン
 
@@ -66,11 +67,12 @@ INTER-Mediator Directive Committee
 
 ### Plan of Efforts after Ver.10
 
-* To be able to prepare the equivalent of a trial VM with Docker
-* Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）
-* Undo per field
-* Enabling the use of web services and microservices as data sources
-* Integrated testing at the sample application level using Selenium　(Partly working on CircleCI now)
+* To be able to prepare the equivalent of a trial VM with Docker.
+* Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
+* Undo per field.
+* Enabling the use of web services and microservices as data sources.
+* Integrated testing at the sample application level using Selenium　(Partly working on CircleCI now).
+* So the Swiftmailer's development stoped, we have to implement the mailing feature with symfony/mailer.
 
 ## Recently Completed Versions
 
