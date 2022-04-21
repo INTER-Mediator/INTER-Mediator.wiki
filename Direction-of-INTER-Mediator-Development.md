@@ -17,7 +17,7 @@ INTER-Mediator Directive Committee
 
 ## 最近に終了しているバージョン
 
-### Ver.9(2022-01-31?)
+### Ver.9(2022-01-31)
 
 * PHPでのデータベース処理を容易に記述できるようにするProxy_ExtSupportトレイトを導入（[アドバイザクラスを作りやすく、及び、最近の修正から](https://presen.msyk.net/im-2201/projector/slide.html)）、加えてDB\Proxyクラスでトランザクション（Commit/Rollback）に対応
 * LDAP認証、ネイティブ認証の仕組みを取り除いた。LDAPサーバを利用して認証したい場合は、SAML認証を利用する。これに伴い、SAML認証についてのマニュアルテスト結果を[レポジトリに記録]( https://github.com/INTER-Mediator/INTER-Mediator/tree/master/spec/Manual-Tests/SAML-Test.md)するようにした
@@ -76,7 +76,7 @@ INTER-Mediator Directive Committee
 
 ## Recently Completed Versions
 
-### Ver.9(2022-01-31?)
+### Ver.9(2022-01-31)
 
 * Introduced the DB\Proxy_ExtSupport trait for creating db operations on PHP ([Easier coding in Advicor Class, Also Latest Updates](https://presen.msyk.net/im-2201/projector/slide.html)）, and the DB\Proxy class supports the transaction (Commit/Rollback).
 * Eliminated the LDAP and Native Authentications. If you require to authenticate with LDAP server, you can use the SAML features. The result of manual testing with SAML features recorded on [the file]( https://github.com/INTER-Mediator/INTER-Mediator/tree/master/spec/Manual-Tests/SAML-Test.md) within this repository
