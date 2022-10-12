@@ -6,16 +6,31 @@ INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.10以降の取り組み予定（重点項目は未定）
+### Ver.11以降の取り組み予定（重点項目は未定）
 
-* トライアルVMに相当するものを、Dockerで用意できるようにする
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
-* フィールド単位のUndo
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
 * Seleniumを利用したサンプルアプリケーションレベルでの統合テスト（一部はCircleCIで稼働中）
 * Swiftmailerが開発を終了しているので、symfony/mailerベースでのメール送信機能に移行する
 
 ## 最近に終了しているバージョン
+
+### Ver.10(2022-10-13)
+
+* トライアルVMを改め、Dockerで稼働するトライアルコンテナを用意（https://github.com/INTER-Mediator/IMApp_Trial）
+* テキストフィールドで編集した結果を5秒後に自動的に保存する
+* データベースのフィールドとバインドしているテキストフィールドの内容を、Control+Shift+Zでページを表示した時の値に戻す
+* サービスサーバーの稼働を既定値ではオフとした
+* 処理中を示すギアの画面の表示を0.3秒以上処理をしている時に限定した
+* ファイルの保存先としてDropboxを利用できるようになった
+* プラグインとして、QRCodeとMermaidに対応した
+* ローカルコンテキストを利用した検索条件指定で、複数の検索条件の論理演算や、検索キーワードのスペースによる分離などに対応した
+* 削除ボタンなど自動的に生成されるボタンのclass属性に追加するクラス名を指定できるようになり、CSSフレームワークとの連動がやりやすくなった
+* 削除や追加ボタンの後にダイアログボックスが表示される場合、そのメッセージを、定義ファイルのコンテキスト定義でカスタマイズできるようになった
+* サーバーサイドのログを、PHPのエラーログに出力させることができるようになった
+* リピータやエンクロジャーの構築後に呼び出されるメソッドを名前規則から定義できるようになり、定義ファイルのコンテキスト定義での指定がなくても利用できるようになった。
+* PHPのクラスを検索するパスを追加で指定できるようになった。
+* 操作ログの処理をさらにカスタマイズできるようなり、クラスを定義して追加のフィールドへの記録処理を記述できるようになった
 
 ### Ver.9(2022-01-31)
 
@@ -67,14 +82,29 @@ INTER-Mediator Directive Committee
 
 ### Plan of Efforts after Ver.10
 
-* To be able to prepare the equivalent of a trial VM with Docker.
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
-* Undo per field.
 * Enabling the use of web services and microservices as data sources.
 * Integrated testing at the sample application level using Selenium　(Partly working on CircleCI now).
 * So the Swiftmailer's development stoped, we have to implement the mailing feature with symfony/mailer.
 
 ## Recently Completed Versions
+
+### Ver.10(2022-10-13)
+
+* The trial VM is retired, and the Docker container which can work for trial purpose is prepared （https://github.com/INTER-Mediator/IMApp_Trial）.
+* The edited text field value is going to store to the db in 5 seconds automatically.
+* The value in text field that binds to the field of the db can retrieve to the initial value of the page loaded with Control+Shift+Z.
+* Service Server still works but it doesn't boot in default.
+* The gear presentation which shows INTER-Mediator working starts to appear after 0.3 seconds in case of still working.
+* Dropbox can use for storing files. 
+* Newly plug-in supports QRCode and Mermaid.
+* The condition with local context can define the operation with multiple items, also the term can divide with space and handle multiple items.
+* Automatic generating button's class attribute can contain any custom names. It's good for corroborating with CSS frameworks.
+* The dialog box message after Delete/Insert buttons can customize with context definitions in the definition file.
+* サーバーサイドのログを、PHPのエラーログに出力させることができるようになった
+* リピータやエンクロジャーの構築後に呼び出されるメソッドを名前規則から定義できるようになり、定義ファイルのコンテキスト定義での指定がなくても利用できるようになった。
+* PHPのクラスを検索するパスを追加で指定できるようになった。
+* 操作ログの処理をさらにカスタマイズできるようなり、クラスを定義して追加のフィールドへの記録処理を記述できるようになった
 
 ### Ver.9(2022-01-31)
 
