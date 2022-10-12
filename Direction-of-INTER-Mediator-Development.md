@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2022-01-30更新）
+# INTER-Mediatorの方向性（2022-10-12更新）
 
 INTER-Mediator Directive Committee
 
@@ -101,10 +101,10 @@ INTER-Mediator Directive Committee
 * The condition with local context can define the operation with multiple items, also the term can divide with space and handle multiple items.
 * Automatic generating button's class attribute can contain any custom names. It's good for corroborating with CSS frameworks.
 * The dialog box message after Delete/Insert buttons can customize with context definitions in the definition file.
-* サーバーサイドのログを、PHPのエラーログに出力させることができるようになった
-* リピータやエンクロジャーの構築後に呼び出されるメソッドを名前規則から定義できるようになり、定義ファイルのコンテキスト定義での指定がなくても利用できるようになった。
-* PHPのクラスを検索するパスを追加で指定できるようになった。
-* 操作ログの処理をさらにカスタマイズできるようなり、クラスを定義して追加のフィールドへの記録処理を記述できるようになった
+* The operation log is more customizable, also the class which assign any value to more fields can define.
+* The naming convention is introduced to the methods called after generating repeater and enclosure without defining in the context.
+* The additional path to search PHP class can be defined in the params.php file.
+* Any messages from the server side processing can store in the PHP error log file.
 
 ### Ver.9(2022-01-31)
 
