@@ -6,14 +6,26 @@ INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.11以降の取り組み予定（重点項目は未定）
+### Ver.12以降の取り組み予定（重点項目は未定）
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
-* Seleniumを利用したサンプルアプリケーションレベルでの統合テスト（一部はCircleCIで稼働中）
-* Swiftmailerが開発を終了しているので、symfony/mailerベースでのメール送信機能に移行する
+* PHP 7.4以降を運用環境として、PHPのコードで型の記述を進める
+* 'instanciate'とミススペルしている箇所があり、複数のレポジトリに渡るので、一気にまとめて直す
+* navigator.userAgentData対応
+* End-to-End Testの充実
 
 ## 最近に終了しているバージョン
+
+### Ver.11(2023-07-27)
+
+* 定義ファイルをYAML/JSONで供給可能に
+* エクスポートのクラスを定義し、エクスポート処理がより簡単に
+* ページの言語対応（ローカライズ）処理の実装
+* ファイル保存で、fileをスキームとしたURLをパスとして保存可能に
+* クライアント間の同期処理については、案件で利用する機会があり、デバッグ等が進んだ
+* Swiftmailerを取り除き、Symphony Mailerベースに切り替えた
+* End-to-EndテストをGitHub Actionsで実行可能になった。加えて、CIプロセスも失敗しないように。phpunit v10対応も
 
 ### Ver.10(2022-10-13)
 
@@ -84,10 +96,25 @@ INTER-Mediator Directive Committee
 
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
 * Enabling the use of web services and microservices as data sources.
+* PHP 7.4以降を運用環境として、PHPのコードで型の記述を進める
+* 'instanciate'とミススペルしている箇所があり、複数のレポジトリに渡るので、一気にまとめて直す
+* navigator.userAgentData対応
+* End-to-End Testの充実
+
 * Integrated testing at the sample application level using Selenium　(Partly working on CircleCI now).
 * So the Swiftmailer's development stoped, we have to implement the mailing feature with symfony/mailer.
 
 ## Recently Completed Versions
+
+### Ver.11(2023-07-27)
+
+* 定義ファイルをYAML/JSONで供給可能に
+* エクスポートのクラスを定義し、エクスポート処理がより簡単に
+* ページの言語対応（ローカライズ）処理の実装
+* ファイル保存で、fileをスキームとしたURLをパスとして保存可能に
+* クライアント間の同期処理については、案件で利用する機会があり、デバッグ等が進んだ
+* Swiftmailerを取り除き、Symphony Mailerベースに切り替えた
+* End-to-EndテストをGitHub Actionsで実行可能になった。加えて、CIプロセスも失敗しないように。phpunit v10対応も
 
 ### Ver.10(2022-10-13)
 
