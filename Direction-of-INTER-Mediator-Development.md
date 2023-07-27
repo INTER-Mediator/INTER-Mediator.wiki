@@ -96,25 +96,22 @@ INTER-Mediator Directive Committee
 
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
 * Enabling the use of web services and microservices as data sources.
-* PHP 7.4以降を運用環境として、PHPのコードで型の記述を進める
-* 'instanciate'とミススペルしている箇所があり、複数のレポジトリに渡るので、一気にまとめて直す
-* navigator.userAgentData対応
-* End-to-End Testの充実
-
-* Integrated testing at the sample application level using Selenium　(Partly working on CircleCI now).
-* So the Swiftmailer's development stoped, we have to implement the mailing feature with symfony/mailer.
+* The least support version of PHP is going to 7.4, and describing type within PHP code.
+* A lot of mis-spelling 'instanciate' has to correct in entirely multiple repositories.
+* Using the navigator.userAgentData for browser checking.
+* More end-to-end test has to be developed.
 
 ## Recently Completed Versions
 
 ### Ver.11(2023-07-27)
 
-* 定義ファイルをYAML/JSONで供給可能に
-* エクスポートのクラスを定義し、エクスポート処理がより簡単に
-* ページの言語対応（ローカライズ）処理の実装
-* ファイル保存で、fileをスキームとしたURLをパスとして保存可能に
-* クライアント間の同期処理については、案件で利用する機会があり、デバッグ等が進んだ
-* Swiftmailerを取り除き、Symphony Mailerベースに切り替えた
-* End-to-EndテストをGitHub Actionsで実行可能になった。加えて、CIプロセスも失敗しないように。phpunit v10対応も
+* Definition file can be described with YAML/JSON format.
+* Defined the exporting class and get easier to develop that functions.
+* Localizing features realize to support multiple languages in on page.
+* In the file uploading features, the file url can be handled to store the file path.
+* Synchronization within clients are debugged because it adapted to a development case.
+* Moved from Swiftmailer to Symphony Mailer.
+* End-to-end tests are added as GitHub Actions, and ci process succeeded, also phpunit v10 adapted.
 
 ### Ver.10(2022-10-13)
 
