@@ -14,7 +14,7 @@ INTER-Mediatorは開発当時より、FileMaker Serverをターゲットとし�
 
 もちろん、WebDirectやClaris Studioといった新しいWeb対応手段は登場してきています。それを使うのであれば、INTER-Mediatorの出番はありませんが、WebページをHTMLをベースに作りたいというニーズに対応すべく、INTER-Meidatorは存在し、可能な限りのFileMaker Serverとの連携を模索していました。
 
-## Ver.6以降ではFileMaker向けの機能の実装をしていない
+## Ver.6以降ではFileMaker向けの機能の一部を実装をしていない
 
 INTER-Mediatorは、Ver.5でFileMaker Serverに全面的に対応している状態ではあります。一方で、Ver.5のアーキテクチャでは通信処理が同期となっていることから、Chrome等ではDeprecatedのメッセージを常に見ることになり、非同期通信のみで実現するVer.6以降のアーキテクチャーに移行しました。現在は、順次バージョンを重ねて、Ver.12を開発している段階になっています。Ver.6以降では内部構造が変わったことから、FileMaker向けの機能の実装をしていないものがあります。
 
