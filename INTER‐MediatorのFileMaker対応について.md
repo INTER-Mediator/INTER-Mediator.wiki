@@ -1,6 +1,5 @@
-# INTER-MediatorのFileMaker対応について
-
 INTER-Mediator Directive Committee
+
 2023-08-01
 
 ## FileMakerに関してはベストエフォート対応とする
