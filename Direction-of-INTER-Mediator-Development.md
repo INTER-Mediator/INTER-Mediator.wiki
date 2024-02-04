@@ -1,21 +1,30 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2023-07-27更新）
+# INTER-Mediatorの方向性（2024-02-XX更新）
 
 INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.12以降の取り組み予定（重点項目は未定）
+### Ver.13以降の取り組み予定（重点項目は未定）
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
-* PHP 7.4以降を運用環境として、PHPのコードで型の記述を進める
-* 'instanciate'とミススペルしている箇所があり、複数のレポジトリに渡るので、一気にまとめて直す
+* アプリケーション内でWeb APIを作成しやすくする仕組みを提供する
 * navigator.userAgentData対応
 * End-to-End Testの充実
 
 ## 最近に終了しているバージョン
+
+### Ver.12(2024-02-XX)
+
+* チュートリアル（学習コンテンツ）が、Ver.12対応となった
+* PHP 7.4以降を運用環境として、PHPのコードで型の記述を既定とした
+* Service Serverの起動処理として利用していたforeverの開発が止まったので、nodaemonに切り替えた
+* スキーマの自動生成機能を実装した。不足するフィールドやテーブルを自動的に作成可能となった（[スキーマを認識してデータベース定義を自動化](https://presen.msyk.net/im-2312/projector/slide.html)）
+* マスター/ディテール形式のページを別々のページファイルで構成する場合のサポートを追加した([一覧/詳細形式のUIで一覧に戻った時の処理](https://presen.msyk.net/im-2401/projector/slide.html))
+* 'instanciate'とミススペルしている箇所がプラグイン・外部ライブラリにあり、これらを直した
+* End-to-End Testとして、マスター/ディテール形式、クライアント間同期、検索ページの動作について検証できるようになった
 
 ### Ver.11(2023-07-27)
 
@@ -86,13 +95,13 @@ INTER-Mediator Directive Committee
 * Ver.5.xは安定版としてサポートを継続する。サポート期間は特に定めない
 
 ==========
-# Direction of INTER-Mediator (Updated at 2022-01-31)
+# Direction of INTER-Mediator (Updated at 2024-02-XX)
 
 INTER-Mediator Directive Committee
 
 ## Future Development Plans
 
-### Plan of Efforts after Ver.10
+### Plan of Efforts after Ver.13
 
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
 * Enabling the use of web services and microservices as data sources.
@@ -102,6 +111,16 @@ INTER-Mediator Directive Committee
 * More end-to-end test has to be developed.
 
 ## Recently Completed Versions
+
+### Ver.12(2024-02-XX)
+
+* Tutorial（Step-by-Step cookbook） supports current version Ver.12.
+* The least support version of PHP is going to 7.4, and describing type within PHP code.
+* The forever for booting Service Server stop to update, so the booting is handled by the nodaemon.
+* Generating schema feature is available. It can automatically create any fields/tables that don't defined. （[Recognizing Schema from Application, and Automatic Database Schema Creation](https://presen.msyk.net/im-2312/projector/slide.html)）
+* APIs for master/detail style pages that are different pages are added. ([On the Master/Detail UI, How is bacing to Master from Detail](https://presen.msyk.net/im-2401/projector/slide.html))
+* Wrong spelling as 'instanciate' in plug-ins and libraries are corrected.
+* Some End-to-End Tests are added, as the master/detail pages, synchronization with clients and searching page.
 
 ### Ver.11(2023-07-27)
 
