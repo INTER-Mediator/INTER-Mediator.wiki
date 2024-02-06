@@ -16,7 +16,7 @@ INTER-Mediator Directive Committee
 
 ## 最近に終了しているバージョン
 
-### Ver.12(2024-02-XX)
+### Ver.12(2024-02-07)
 
 * チュートリアル（学習コンテンツ）が、Ver.12対応となった
 * PHP 7.4以降を運用環境として、PHPのコードで型の記述を既定とした
@@ -112,7 +112,7 @@ INTER-Mediator Directive Committee
 
 ## Recently Completed Versions
 
-### Ver.12(2024-02-XX)
+### Ver.12(2024-02-07)
 
 * Tutorial（Step-by-Step cookbook） supports current version Ver.12.
 * The least support version of PHP is going to 7.4, and describing type within PHP code.
