@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2024-02-XX更新）
+# INTER-Mediatorの方向性（2024-02-07更新）
 
 INTER-Mediator Directive Committee
 
@@ -20,7 +20,7 @@ INTER-Mediator Directive Committee
 
 * チュートリアル（学習コンテンツ）が、Ver.12対応となった
 * PHP 7.4以降を運用環境として、PHPのコードで型の記述を既定とした
-* Service Serverの起動処理として利用していたforeverの開発が止まったので、nodaemonに切り替えた
+* Service Serverの起動処理として利用していたforeverの開発が止まったので、nodemonに切り替えた
 * スキーマの自動生成機能を実装した。不足するフィールドやテーブルを自動的に作成可能となった（[スキーマを認識してデータベース定義を自動化](https://presen.msyk.net/im-2312/projector/slide.html)）
 * マスター/ディテール形式のページを別々のページファイルで構成する場合のサポートを追加した([一覧/詳細形式のUIで一覧に戻った時の処理](https://presen.msyk.net/im-2401/projector/slide.html))
 * 'instanciate'とミススペルしている箇所がプラグイン・外部ライブラリにあり、これらを直した
@@ -116,7 +116,7 @@ INTER-Mediator Directive Committee
 
 * Tutorial（Step-by-Step cookbook） supports current version Ver.12.
 * The least support version of PHP is going to 7.4, and describing type within PHP code.
-* The forever for booting Service Server stop to update, so the booting is handled by the nodaemon.
+* The forever for booting Service Server stop to update, so the booting is handled by the nodemon.
 * Generating schema feature is available. It can automatically create any fields/tables that don't defined. （[Recognizing Schema from Application, and Automatic Database Schema Creation](https://presen.msyk.net/im-2312/projector/slide.html)）
 * APIs for master/detail style pages that are different pages are added. ([On the Master/Detail UI, How is bacing to Master from Detail](https://presen.msyk.net/im-2401/projector/slide.html))
 * Wrong spelling as 'instanciate' in plug-ins and libraries are corrected.
