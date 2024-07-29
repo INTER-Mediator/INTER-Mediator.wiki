@@ -18,6 +18,7 @@ INTER-Mediator Directive Committee
 * ファイルアップロードコンポーネントの高性能バージョン
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
+* PHPのサポートバージョンを、Ver.8.1以降とする
 
 ## 最近に終了しているバージョン
 
@@ -119,6 +120,7 @@ INTER-Mediator Directive Committee
 * File uploading component with extreme features JS library.
 * Modernizing JavaScript execution envrionment.
 * Automatic generating the site navigation.
+* Supporting PHP version is going to up to Ver.8.1.
 
 ## Recently Completed Versions
 
