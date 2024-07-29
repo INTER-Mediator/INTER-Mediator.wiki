@@ -13,6 +13,10 @@ INTER-Mediator Directive Committee
 * アプリケーション内でWeb APIを作成しやすくする仕組みを提供する
 * navigator.userAgentData対応
 * End-to-End Testの充実
+* Email以外の2要素認証動作の提供
+* LLM等を利用したドキュメント検索
+* ファイルアップロードコンポーネントの高性能バージョン
+* JavaScript実行環境のモダナイズ
 
 ## 最近に終了しているバージョン
 
@@ -109,6 +113,10 @@ INTER-Mediator Directive Committee
 * A lot of mis-spelling 'instanciate' has to correct in entirely multiple repositories.
 * Using the navigator.userAgentData for browser checking.
 * More end-to-end test has to be developed.
+* 2-factor authentication other than e-mail.
+* Document search system with LLM.
+* File uploading component with extreme features JS library.
+* Modernizing JavaScript execution envrionment.
 
 ## Recently Completed Versions
 
