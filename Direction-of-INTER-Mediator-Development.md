@@ -17,6 +17,7 @@ INTER-Mediator Directive Committee
 * LLM等を利用したドキュメント検索
 * ファイルアップロードコンポーネントの高性能バージョン
 * JavaScript実行環境のモダナイズ
+* サイトのナビゲーションを自動生成する機能
 
 ## 最近に終了しているバージョン
 
@@ -117,6 +118,7 @@ INTER-Mediator Directive Committee
 * Document search system with LLM.
 * File uploading component with extreme features JS library.
 * Modernizing JavaScript execution envrionment.
+* Automatic generating the site navigation.
 
 ## Recently Completed Versions
 
