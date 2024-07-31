@@ -19,6 +19,7 @@ INTER-Mediator Directive Committee
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
 * PHPのサポートバージョンを、Ver.8.1以降とする
+* グラフ表示などを行うためのコンポーネント基盤
 
 ## 最近に終了しているバージョン
 
@@ -121,6 +122,7 @@ INTER-Mediator Directive Committee
 * Modernizing JavaScript execution envrionment.
 * Automatic generating the site navigation.
 * Supporting PHP version is going to up to Ver.8.1.
+* Foundation of JavaScript component with context based binding to add the Chart one.
 
 ## Recently Completed Versions
 
