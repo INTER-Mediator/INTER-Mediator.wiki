@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2024-02-07更新）
+# INTER-Mediatorの方向性（2024-08-04更新）
 
 INTER-Mediator Directive Committee
 
@@ -114,7 +114,7 @@ INTER-Mediator Directive Committee
 
 ### Ver.5.x系列
 
-* Ver.5.xは安定版としてサポートを継続する。サポート期間は特に定めない
+* 2023年末にサポートを終了しました。
 
 ==========
 # Direction of INTER-Mediator (Updated at 2024-02-XX)
@@ -232,4 +232,4 @@ INTER-Mediator Directive Committee
 
 ### Ver.5.x Series
 
-* Ver.5.x will continue to be supported as a stable version. There is no specific support period.
+* Ver.5.x went to out of support at the end of 2023.
