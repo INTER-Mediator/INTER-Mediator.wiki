@@ -27,7 +27,7 @@ INTER-Mediator Directive Committee
 
 ### Ver.13(近日リリース予定)
 
-* 電子メールによる2要素認証
+* 電子メールによる2要素認証（[2要素認証の実装](https://presen.msyk.net/im-2405/projector/slide.html)）
 * End-to-End Testの充実（電子メール認証、ユーザやグループの認可、ファイル表示と送信）
 * ページネーションに見えている「更新」ボタンを既定で非表示にした
 * ログインパネルのカスタマイズポイントを増加（説明文やボタンの定義など）
@@ -143,6 +143,19 @@ INTER-Mediator Directive Committee
 
 ## Recently Completed Versions
 
+### Ver.13(Coming soon)
+
+* 2-factor authentication with email （[Implementing 2-factor authentication - Japanese](https://presen.msyk.net/im-2405/projector/slide.html)）.
+* Added some End-to-End Tests （authentication by email, authorization, file display and upload).
+* The Update button on pagination goes invisible by default.
+* Added customizing points for the login panel (Explanation and buttons).
+* The sample app to enroll and reset password with email are rewritten.
+* The sample app for editing mail templates is added.
+* Bug fix for SAML authentication, also it's possible to combine some SAML attributes.
+* INTERMediatorOnPage.loguout method supports SAML, and it can log out on any cases.
+* Refactoring the server code especially authentication and authorization parts.
+* XMLHttpRequest is replaced with fetch function.
+
 ### Ver.12(2024-02-07)
 
 * Tutorial（Step-by-Step cookbook） supports current version Ver.12.
@@ -152,19 +165,6 @@ INTER-Mediator Directive Committee
 * APIs for master/detail style pages that are different pages are added. ([On the Master/Detail UI, How is bacing to Master from Detail](https://presen.msyk.net/im-2401/projector/slide.html))
 * Wrong spelling as 'instanciate' in plug-ins and libraries are corrected.
 * Some End-to-End Tests are added, as the master/detail pages, synchronization with clients and searching page.
-
-### Ver.13(Coming soon)
-
-* 2-factor authentication with email.
-* Added some End-to-End Tests （authentication by email, authorization, file display and upload).
-* The Update button on pagination goes invisible by default.
-* Added customizing points for the login panel (Explanation and buttons).
-* The sample app to enroll and reset password with email are rewritten.
-＊ The sample app for editing mail templates is added.
-* Bug fix for SAML authentication, also it's possible to combine some SAML attributes.
-* INTERMediatorOnPage.loguout method supports SAML, and it can log out on any cases.
-* Refactoring the server code especially authentication and authorization parts.
-* XMLHttpRequest is replaced with fetch function.
 
 ### Ver.11(2023-07-27)
 
