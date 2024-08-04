@@ -20,6 +20,7 @@ INTER-Mediator Directive Committee
 * サイトのナビゲーションを自動生成する機能
 * PHPのサポートバージョンを、Ver.8.1以降とする
 * グラフ表示などを行うためのコンポーネント基盤
+* OAuth対応をどうするのか？
 
 ## 最近に終了しているバージョン
 
@@ -123,6 +124,7 @@ INTER-Mediator Directive Committee
 * Automatic generating the site navigation.
 * Supporting PHP version is going to up to Ver.8.1.
 * Foundation of JavaScript component with context based binding to add the Chart one.
+* How to support OAuth?
 
 ## Recently Completed Versions
 
