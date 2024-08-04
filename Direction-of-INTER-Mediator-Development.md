@@ -9,6 +9,7 @@ INTER-Mediator Directive Committee
 ### Ver.13以降の取り組み予定（重点項目は未定）
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
+* End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
 * アプリケーション内でWeb APIを作成しやすくする仕組みを提供する
 * navigator.userAgentData対応
@@ -112,6 +113,7 @@ INTER-Mediator Directive Committee
 ### Plan of Efforts after Ver.13
 
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
+* Assured features generated from the annotations of End-to-End Test code ([Documenting Test and feed-back to requirements - Japanese](https://presen.msyk.net/im-2309/projector/slide.html))
 * Enabling the use of web services and microservices as data sources.
 * The least support version of PHP is going to 7.4, and describing type within PHP code.
 * A lot of mis-spelling 'instanciate' has to correct in entirely multiple repositories.
