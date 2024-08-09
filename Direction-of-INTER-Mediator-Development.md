@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2024-08-04更新）
+# INTER-Mediatorの方向性（2024-08-09更新）
 
 INTER-Mediator Directive Committee
 
