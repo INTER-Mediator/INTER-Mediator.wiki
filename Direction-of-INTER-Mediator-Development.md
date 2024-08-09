@@ -22,13 +22,13 @@ INTER-Mediator Directive Committee
 * OAuth対応をどうするのか？
 * ページファイル（HTMLファイル）を部品化して合成する仕組み
 
-## 最近に終了しているバージョン
-
 ### Ver.14(近日移行予定)での重点開発項目
 
 * PHPのサポートバージョンを、Ver.8.1以降とする
 * passkeyをサポートする（SAML経由でkeycloakを使うという手段があり、一度検証する）
 * グラフ表示などを行うためのコンポーネント基盤
+
+## 最近に終了しているバージョン
 
 ### Ver.13(近日リリース予定)
 
@@ -145,13 +145,13 @@ INTER-Mediator Directive Committee
 * How to support OAuth?
 * HTML components for building a page file.
 
-## Recently Completed Versions
-
 ### Ver.14(Starting soon), Focusing below:
 
 * Supporting PHP version is going to up to Ver.8.1.
 * Passkey support (or supporting with SAML2 platform).
 * Foundation of JavaScript component with context based binding to add the Chart one.
+
+## Recently Completed Versions
 
 ### Ver.13(Coming soon)
 
