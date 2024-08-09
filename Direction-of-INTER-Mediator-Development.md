@@ -6,7 +6,7 @@ INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.14以降の取り組み予定（重点項目は未定）
+### Ver.14以降の取り組み予定
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
