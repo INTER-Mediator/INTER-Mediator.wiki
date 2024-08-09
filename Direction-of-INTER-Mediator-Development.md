@@ -6,7 +6,7 @@ INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.13以降の取り組み予定（重点項目は未定）
+### Ver.14以降の取り組み予定（重点項目は未定）
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
@@ -19,11 +19,16 @@ INTER-Mediator Directive Committee
 * ファイルアップロードコンポーネントの高性能バージョン
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
-* PHPのサポートバージョンを、Ver.8.1以降とする
-* グラフ表示などを行うためのコンポーネント基盤
 * OAuth対応をどうするのか？
+* ページファイル（HTMLファイル）を部品化して合成する仕組み
 
 ## 最近に終了しているバージョン
+
+### Ver.14(近日移行予定)での重点開発項目
+
+* PHPのサポートバージョンを、Ver.8.1以降とする
+* passkeyをサポートする（SAML経由でkeycloakを使うという手段があり、一度検証する）
+* グラフ表示などを行うためのコンポーネント基盤
 
 ### Ver.13(近日リリース予定)
 
@@ -123,7 +128,7 @@ INTER-Mediator Directive Committee
 
 ## Future Development Plans
 
-### Plan of Efforts after Ver.13
+### Plan of Efforts after Ver.14
 
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
 * Assured features generated from the annotations of End-to-End Test code ([Documenting Test and feed-back to requirements - Japanese](https://presen.msyk.net/im-2309/projector/slide.html))
@@ -137,11 +142,16 @@ INTER-Mediator Directive Committee
 * File uploading component with extreme features JS library.
 * Modernizing JavaScript execution envrionment.
 * Automatic generating the site navigation.
-* Supporting PHP version is going to up to Ver.8.1.
-* Foundation of JavaScript component with context based binding to add the Chart one.
 * How to support OAuth?
+* HTML components for building a page file.
 
 ## Recently Completed Versions
+
+### Ver.14(Starting soon), Focusing below:
+
+* Supporting PHP version is going to up to Ver.8.1.
+* Passkey support (or supporting with SAML2 platform).
+* Foundation of JavaScript component with context based binding to add the Chart one.
 
 ### Ver.13(Coming soon)
 
