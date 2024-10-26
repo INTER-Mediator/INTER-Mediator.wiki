@@ -20,7 +20,6 @@ INTER-Mediator Directive Committee
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
 * OAuth対応をどうするのか？
-* ページファイル（HTMLファイル）を部品化して合成する仕組み
 
 ### Ver.14での重点開発項目
 
@@ -28,7 +27,7 @@ INTER-Mediator Directive Committee
 * passkeyをサポートする（SAML経由でkeycloakを使うという手段があり、一度検証する）
 * グラフ表示などを行うためのコンポーネント基盤
 * パスワード記述をレポジトリ外にできるようにする
-* HTMLファイルに別のHTML要素を差し込み
+* ページファイル（HTMLファイル）を部品化して合成する仕組み
 
 ## 最近に終了しているバージョン
 
@@ -145,7 +144,6 @@ INTER-Mediator Directive Committee
 * Modernizing JavaScript execution envrionment.
 * Automatic generating the site navigation.
 * How to support OAuth?
-* HTML components for building a page file.
 
 ### Ver.14, Focusing below:
 
@@ -153,7 +151,7 @@ INTER-Mediator Directive Committee
 * Passkey support (or supporting with SAML2 platform).
 * Foundation of JavaScript component with context based binding to add the Chart one.
 * Avoiding any sensitive string as like password within repository.
-* HTML fragments can insert into the HTML file.
+* HTML components for building a page file.
 
 ## Recently Completed Versions
 
