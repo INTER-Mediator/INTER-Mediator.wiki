@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2024-08-09更新）
+# INTER-Mediatorの方向性（2024-10-26更新）
 
 INTER-Mediator Directive Committee
 
@@ -22,15 +22,17 @@ INTER-Mediator Directive Committee
 * OAuth対応をどうするのか？
 * ページファイル（HTMLファイル）を部品化して合成する仕組み
 
-### Ver.14(近日移行予定)での重点開発項目
+### Ver.14での重点開発項目
 
 * PHPのサポートバージョンを、Ver.8.1以降とする
 * passkeyをサポートする（SAML経由でkeycloakを使うという手段があり、一度検証する）
 * グラフ表示などを行うためのコンポーネント基盤
+* パスワード記述をレポジトリ外にできるようにする
+* HTMLファイルに別のHTML要素を差し込み
 
 ## 最近に終了しているバージョン
 
-### Ver.13(近日リリース予定)
+### Ver.13(2024-10-26)
 
 * 電子メールによる2要素認証（[2要素認証の実装](https://presen.msyk.net/im-2405/projector/slide.html)）
 * End-to-End Testの充実（電子メール認証、ユーザやグループの認可、ファイル表示と送信）
@@ -122,7 +124,7 @@ INTER-Mediator Directive Committee
 * 2023年末にサポートを終了しました。
 
 ==========
-# Direction of INTER-Mediator (Updated at 2024-02-XX)
+# Direction of INTER-Mediator (Updated at 2024-10-26)
 
 INTER-Mediator Directive Committee
 
@@ -145,15 +147,17 @@ INTER-Mediator Directive Committee
 * How to support OAuth?
 * HTML components for building a page file.
 
-### Ver.14(Starting soon), Focusing below:
+### Ver.14, Focusing below:
 
 * Supporting PHP version is going to up to Ver.8.1.
 * Passkey support (or supporting with SAML2 platform).
 * Foundation of JavaScript component with context based binding to add the Chart one.
+* Avoiding any sensitive string as like password within repository.
+* HTML fragments can insert into the HTML file.
 
 ## Recently Completed Versions
 
-### Ver.13(Coming soon)
+### Ver.13(2024-10-26)
 
 * 2-factor authentication with email （[Implementing 2-factor authentication - Japanese](https://presen.msyk.net/im-2405/projector/slide.html)）.
 * Added some End-to-End Tests （authentication by email, authorization, file display and upload).
