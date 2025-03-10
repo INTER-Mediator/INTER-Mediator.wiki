@@ -10,6 +10,7 @@ INTER-Mediator Directive Committee
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
+* セキュリティレベルを高めるための検知機能の組み込み([セキュリティを高める施策の検討](https://presen.msyk.net/im-2312/projector/slide.html))
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
 * アプリケーション内でWeb APIを作成しやすくする仕組みを提供する
 * navigator.userAgentData対応
@@ -19,15 +20,23 @@ INTER-Mediator Directive Committee
 * ファイルアップロードコンポーネントの高性能バージョン
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
-* OAuth対応をどうするのか？
+* passkeyをネイティブサポートする
+* OAuth対応を広める
 
-### Ver.14での重点開発項目
+### Ver.15での重点開発項目
 
-* PHPのサポートバージョンを、Ver.8.1以降とする
-* passkeyをサポートする（SAML経由でkeycloakを使うという手段があり、一度検証する）
-* グラフ表示などを行うためのコンポーネント基盤
-* パスワード記述をレポジトリ外にできるようにする
-* ページファイル（HTMLファイル）を部品化して合成する仕組み
+(TBD)
+
+### Ver.14(Coming soon)
+
+* PHPのサポートバージョンを、Ver.8.1以降とした
+* FX.php経由のFileMaker Serverサポートは、PHPのバージョン対応の問題があるため、非サポートとした。FileMaker Serverを使う場合は、ESSないしはData APIを使ってください。
+* LLM用のプロンプトを公開しました。Windsurfでの自動プログラミングに利用できます([Webアプリを自動生成、ここまでできる！](https://blog.msyk.net/?p=1776))
+* OAuth2による認証機能が復活しました。Google、Facebookに対応しています。
+* passkeyをサポート（SAML経由でkeycloakを使うという手段がある。keycloakでの認証は確認できた）
+* グラフ表示などを行うためのコンポーネント基盤とchart.jsによるグラフ作成プラグイン
+* パスワード記述をレポジトリ外にできるようにした([パスワードを他の場所に、及び、HTMLの部品化](https://presen.msyk.net/im-2311/projector/slide.html))
+* ページファイル（HTMLファイル）を部品化して合成する仕組みを組み込んだ([パスワードを他の場所に、及び、HTMLの部品化](https://presen.msyk.net/im-2311/projector/slide.html))
 
 ## 最近に終了しているバージョン
 
