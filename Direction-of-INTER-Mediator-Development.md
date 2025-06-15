@@ -6,7 +6,7 @@ INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.14以降の取り組み予定
+### Ver.15以降の取り組み予定
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
@@ -27,18 +27,23 @@ INTER-Mediator Directive Committee
 
 (TBD)
 
-### Ver.14(Coming soon)
+## 最近に終了しているバージョン
+
+### Ver.14(2025-06-XX)
 
 * PHPのサポートバージョンを、Ver.8.1以降とした
 * FX.php経由のFileMaker Serverサポートは、PHPのバージョン対応の問題があるため、非サポートとした。FileMaker Serverを使う場合は、ESSないしはData APIを使ってください。
 * LLM用のプロンプトを公開しました。Windsurfでの自動プログラミングに利用できます([Webアプリを自動生成、ここまでできる！](https://blog.msyk.net/?p=1776))
 * OAuth2による認証機能が復活しました。Google、Facebookに対応しています。
-* passkeyをサポート（SAML経由でkeycloakを使うという手段がある。keycloakでの認証は確認できた）
-* グラフ表示などを行うためのコンポーネント基盤とchart.jsによるグラフ作成プラグイン
+* マイナンバーカード認証がOAuth2プロバイダとして実装([マイナンバーカード認証サービスの利用](https://presen.msyk.net/im-2505/projector/slide.html))([マイナンバーカードでユーザ登録](https://presen.msyk.net/im-2506/projector/slide.html))
+* passkeyを理論的にはサポート可能なことを確認（SAML経由でkeycloakを使うという手段があり、keycloakでのSAML認証は確認できた）
+* chart.jsを使用したグラフ機能が実装（data-im-widget-alone属性を使用）([チャート作成プラグイン](https://presen.msyk.net/im-2503/projector/slide.html))
 * パスワード記述をレポジトリ外にできるようにした([パスワードを他の場所に、及び、HTMLの部品化](https://presen.msyk.net/im-2411/projector/slide.html))
 * ページファイル（HTMLファイル）を部品化して合成する仕組みを組み込んだ([パスワードを他の場所に、及び、HTMLの部品化](https://presen.msyk.net/im-2411/projector/slide.html))
-
-## 最近に終了しているバージョン
+* Docker用のGitHub Action「container-build.yml」の追加
+* TinyMCEプラグインがHugeRTEプラグインに置き換え
+* ユーザー名の大文字・小文字変換機能を導入
+* OAuthとマイナンバーカード認証のための手動テスト手順が追加
 
 ### Ver.13(2024-10-26)
 
@@ -138,7 +143,7 @@ INTER-Mediator Directive Committee
 
 ## Future Development Plans
 
-### Plan of Efforts after Ver.14
+### Plan of Efforts after Ver.15
 
 * Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
 * Assured features generated from the annotations of End-to-End Test code ([Documenting Test and feed-back to requirements - Japanese](https://presen.msyk.net/im-2309/projector/slide.html))
@@ -154,15 +159,23 @@ INTER-Mediator Directive Committee
 * Automatic generating the site navigation.
 * How to support OAuth?
 
-### Ver.14, Focusing below:
-
-* Supporting PHP version is going to up to Ver.8.1.
-* Passkey support (or supporting with SAML2 platform).
-* Foundation of JavaScript component with context based binding to add the Chart one.
-* Avoiding any sensitive string as like password within repository.
-* HTML components for building a page file.
-
 ## Recently Completed Versions
+
+### Ver.14(2025-06-XX)
+
+* PHP support version has been updated to Ver. 8.1 and later
+* FileMaker Server support via FX.php is no longer supported due to PHP version compatibility issues. If you need to use FileMaker Server, please use ESS or Data API.
+* LLM prompts have been published. They can be used for automatic programming in Windsurf ([Web app auto-generation, look how far we've come!](https://blog.msyk.net/?p=1776))
+* OAuth2 authentication functionality has been restored. Google and Facebook are supported.
+* My Number Card authentication has been implemented as an OAuth2 provider ([Using My Number Card Authentication Service](https://presen.msyk.net/im-2505/projector/slide.html))([User Registration with My Number Card](https://presen.msyk.net/im-2506/projector/slide.html))
+* Confirmed support for passkey theoretically (through SAML via keycloak, and SAML authentication with keycloak has been verified)
+* Graph functionality using chart.js has been implemented (using data-im-widget-alone attribute) ([Chart Creation Plugin](https://presen.msyk.net/im-2503/projector/slide.html))
+* Enabled sensitive string to be stored outside the repository ([Passwords in Other Locations, and HTML Component System](https://presen.msyk.net/im-2411/projector/slide.html))
+* Implemented a mechanism to modularize and combine page files (HTML files) ([Passwords in Other Locations, and HTML Component System](https://presen.msyk.net/im-2411/projector/slide.html))
+* Added "container-build.yml" GitHub Action for Docker
+* TinyMCE plugin replaced with HugeRTE plugin
+* Introduced case conversion feature for usernames
+* Added manual testing procedures for OAuth and My Number Card authentication
 
 ### Ver.13(2024-10-26)
 
