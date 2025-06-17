@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2024-10-26更新）
+# INTER-Mediatorの方向性（2025-06-16更新）
 
 INTER-Mediator Directive Committee
 
@@ -25,11 +25,11 @@ INTER-Mediator Directive Committee
 
 ### Ver.15での重点開発項目
 
-(TBD)
+* リストの並び順に影響のあるフィールドの変更を行った場合に直後に並べ替えを行う
 
 ## 最近に終了しているバージョン
 
-### Ver.14(2025-06-XX)
+### Ver.14(2025-06-16)
 
 * PHPのサポートバージョンを、Ver.8.1以降とした
 * FX.php経由のFileMaker Serverサポートは、PHPのバージョン対応の問題があるため、非サポートとした。FileMaker Serverを使う場合は、ESSないしはData APIを使ってください。
@@ -137,7 +137,7 @@ INTER-Mediator Directive Committee
 * 2023年末にサポートを終了しました。
 
 ==========
-# Direction of INTER-Mediator (Updated at 2024-10-26)
+# Direction of INTER-Mediator (Updated at 2025-06-16)
 
 INTER-Mediator Directive Committee
 
@@ -161,7 +161,7 @@ INTER-Mediator Directive Committee
 
 ## Recently Completed Versions
 
-### Ver.14(2025-06-XX)
+### Ver.14(2025-06-16)
 
 * PHP support version has been updated to Ver. 8.1 and later
 * FileMaker Server support via FX.php is no longer supported due to PHP version compatibility issues. If you need to use FileMaker Server, please use ESS or Data API.
