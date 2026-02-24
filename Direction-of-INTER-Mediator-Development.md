@@ -20,6 +20,7 @@ INTER-Mediator Directive Committee
 * サイトのナビゲーションを自動生成する機能
 * OAuth対応を広める
 * アップロードしたファイルのファイル名をカスタマイズ
+* WebDriverIOのVer.9でEnd-to-End Testを実行できるようにする
 
 ## 最近に終了しているバージョン
 
