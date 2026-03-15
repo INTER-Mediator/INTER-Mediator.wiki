@@ -19,7 +19,6 @@ INTER-Mediator Directive Committee
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
 * OAuth対応を広める
-* アップロードしたファイルのファイル名をカスタマイズ
 * WebDriverIOのVer.9でEnd-to-End Testを実行できるようにする
 
 ## 最近に終了しているバージョン
@@ -30,6 +29,7 @@ INTER-Mediator Directive Committee
 * Email以外の2要素認証動作の提供
 * リストの並び順に影響のあるフィールドの変更を行った場合に直後に並べ替えを行う
 * アプリケーション内でWeb APIを作成しやすくする仕組みを提供する
+* アップロードしたファイルのファイル名をカスタマイズ
 
 ### Ver.14(2025-06-16)
 
