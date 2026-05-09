@@ -27,17 +27,18 @@ INTER-Mediator Directive Committee
 
 ### Ver.15(2026-05-10)
 
-* passkeyによる認証に対応。passkeyを登録するページの作成サポート機能も用意した。
-* Authenticatorによる2要素認証に対応した。また、登録ページの作成サポートや、コード入力のUIのカスタマイズもできるようにした。
+* passkeyによる認証に対応。passkeyを登録するページの作成サポート機能も用意した。（[Passkeyによる認証](https://presen.msyk.net/im-2601/projector/slide.html)）
+* Authenticatorによる2要素認証に対応した。また、登録ページの作成サポートや、コード入力のUIのカスタマイズもできるようにした。（[Authenticatorによる二要素認証](https://presen.msyk.net/im-2602/projector/slide.html)）
 * AIによるコーディング向けのプロンプトとして、関連テーブルを定義して編集を行う仕組みを追加できるものを追加した。
 * リストの並び順に影響のあるフィールドの変更を行った場合に直後に並べ替えを行うようにした。
-* コンテキスト定義を元にWeb APIを提供する仕組みを追加した。
+* コンテキスト定義を元にWeb APIを提供する仕組みを追加した。（[定義ファイルからREST APIを生成](https://presen.msyk.net/im-2509/projector/slide.html)）
 * アップロードしたファイルのファイル名をカスタマイズできるようになった。
 * インポートの前後に呼び出されるメソッドを定義でき、AfterImportあるいはBeforeImportをインプリメントして利用できるようにした。
 * data-im-format="markdown"の指定により、テキストの内容をマークダウンとして解釈してレイアウトができるようになった。
-* 認証のブルートフォース攻撃対応のため、一定時間内に一定数以上の認証の失敗があるIPアドレスに対して通信を遮断する機能を追加した。既定値ではオフとなっている。
+* 認証のブルートフォース攻撃対応のため、一定時間内に一定数以上の認証の失敗があるIPアドレスに対して通信を遮断する機能を追加した。既定値ではオフとなっている。（[認証のブルートフォース攻撃対策](https://presen.msyk.net/im-2605/projector/slide.html)）
 * 認証情報を保持するクッキーのSameSite属性をStrictにした。
 * WebDriverIOのVer.9でEnd-to-End Testを実行できるようにしたが、一部のテストはVer.9で全く稼働せず、Ver.8の動作環境も別ディレクトリに用意した。
+* ショートムービーによる解説を公開した。（[INTER-Mediator紹介ビデオ(2025)](https://inter-mediator.info/ja/for-novices/videos2025.html)）
 
 ### Ver.14(2025-06-16)
 
@@ -172,17 +173,18 @@ INTER-Mediator Directive Committee
 
 ### Ver.15 (2026-05-10)
 
-* Added support for passkey authentication. Also provided a helper for creating passkey registration pages.
-* Added support for two-factor authentication with Authenticator. Also provided registration page creation support and customizable UI for code entry.
+* Added support for passkey authentication. Also provided a helper for creating passkey registration pages. ([Authentication with Passkey証](https://presen.msyk.net/im-2601/projector/slide.html))
+* Added support for two-factor authentication with Authenticator. Also provided registration page creation support and customizable UI for code entry. ([Two-factor Authentication with Authenticator](https://presen.msyk.net/im-2602/projector/slide.html))
 * Added a prompt for AI-assisted coding that enables defining and editing related tables.
 * When a field that affects list sort order is modified, the list is now re-sorted immediately afterward.
-* Added a mechanism to provide Web APIs based on context definitions.
+* Added a mechanism to provide Web APIs based on context definitions. ([Generating REST API from Definition File](https://presen.msyk.net/im-2509/projector/slide.html))
 * Uploaded file names can now be customized.
 * Methods can now be defined to be called before and after import, implemented via the AfterImport or BeforeImport interfaces.
 * Specifying data-im-format="markdown" now allows text content to be interpreted and rendered as Markdown.
-* To counter brute-force authentication attacks, added a feature that blocks communication from IP addresses with a certain number of authentication failures within a given time period. This is disabled by default.
+* To counter brute-force authentication attacks, added a feature that blocks communication from IP addresses with a certain number of authentication failures within a given time period. This is disabled by default. ([Responding the Brute-Force Attack for Breaking Authentication](https://presen.msyk.net/im-2605/projector/slide.html))
 * Added the SameSite attribute of the authentication cookie and set to Strict.
 * Updated End-to-End Tests to run on WebDriverIO Ver.9, though some tests do not work at all on Ver.9, so a separate directory with a Ver.8 environment was also prepared.
+* Manual in short movies are created (talking with Japanese) ([Short Movies Introducing INTER-Mediator(2025)](https://inter-mediator.info/ja/for-novices/videos2025.html))
 
 ### Ver.14(2025-06-16)
 
