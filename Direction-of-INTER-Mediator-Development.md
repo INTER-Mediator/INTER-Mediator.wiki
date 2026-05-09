@@ -1,16 +1,19 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2025-06-16更新）
+# INTER-Mediatorの方向性（2026-05-10更新）
 
 INTER-Mediator Directive Committee
 
 ## 今後の開発課題
 
-### Ver.15以降の取り組み予定
+### Ver.16以降の取り組み予定
 
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
 * セキュリティレベルを高めるための検知機能の組み込み([セキュリティを高める施策の検討](https://presen.msyk.net/im-2412/projector/slide.html))
+* デバッグをアクティブにしていることを目立たせるために、画面に大きくメッセージを出すようにする
+* SHA-1ベースの認証機能を取り除き、SHA-256のみとする。また、ソルトの長さも16バイトと長いものにする
+* REST APIの自動生成で、クレデンシャルを伝達する方法を提供する
 * Webサービスやマイクロサービスをデータソースとして利用できるようにする
 * navigator.userAgentData対応
 * End-to-End Testの充実
@@ -19,17 +22,22 @@ INTER-Mediator Directive Committee
 * JavaScript実行環境のモダナイズ
 * サイトのナビゲーションを自動生成する機能
 * OAuth対応を広める
-* WebDriverIOのVer.9でEnd-to-End Testを実行できるようにする
 
 ## 最近に終了しているバージョン
 
-### Ver.15(2026-0X-XX)
+### Ver.15(2026-05-10)
 
-* passkeyをネイティブサポートする
-* Email以外の2要素認証動作の提供
-* リストの並び順に影響のあるフィールドの変更を行った場合に直後に並べ替えを行う
-* アプリケーション内でWeb APIを作成しやすくする仕組みを提供する
-* アップロードしたファイルのファイル名をカスタマイズ
+* passkeyによる認証に対応。passkeyを登録するページの作成サポート機能も用意した。
+* Authenticatorによる2要素認証に対応した。また、登録ページの作成サポートや、コード入力のUIのカスタマイズもできるようにした。
+* AIによるコーディング向けのプロンプトとして、関連テーブルを定義して編集を行う仕組みを追加できるものを追加した。
+* リストの並び順に影響のあるフィールドの変更を行った場合に直後に並べ替えを行うようにした。
+* コンテキスト定義を元にWeb APIを提供する仕組みを追加した。
+* アップロードしたファイルのファイル名をカスタマイズできるようになった。
+* インポートの前後に呼び出されるメソッドを定義でき、AfterImportあるいはBeforeImportをインプリメントして利用できるようにした。
+* data-im-format="markdown"の指定により、テキストの内容をマークダウンとして解釈してレイアウトができるようになった。
+* 認証のブルートフォース攻撃対応のため、一定時間内に一定数以上の認証の失敗があるIPアドレスに対して通信を遮断する機能を追加した。既定値ではオフとなっている。
+* 認証情報を保持するクッキーのSameSite属性をStrictにした。
+* WebDriverIOのVer.9でEnd-to-End Testを実行できるようにしたが、一部のテストはVer.9で全く稼働せず、Ver.8の動作環境も別ディレクトリに用意した。
 
 ### Ver.14(2025-06-16)
 
@@ -139,29 +147,42 @@ INTER-Mediator Directive Committee
 * 2023年末にサポートを終了しました。
 
 ==========
-# Direction of INTER-Mediator (Updated at 2025-06-16)
+# Direction of INTER-Mediator (Updated at 2026-05-10)
 
 INTER-Mediator Directive Committee
 
 ## Future Development Plans
 
-### Plan of Efforts after Ver.15
-
-* Enabling the definition of batch processing（[The plan for batch processing - Japanese](https://presen.msyk.net/im-2109/projector/slide.html)）.
-* Assured features generated from the annotations of End-to-End Test code ([Documenting Test and feed-back to requirements - Japanese](https://presen.msyk.net/im-2309/projector/slide.html))
-* Enabling the use of web services and microservices as data sources.
-* The least support version of PHP is going to 7.4, and describing type within PHP code.
-* A lot of mis-spelling 'instanciate' has to correct in entirely multiple repositories.
-* Using the navigator.userAgentData for browser checking.
-* More end-to-end test has to be developed.
-* 2-factor authentication other than e-mail.
-* Document search system with LLM.
-* File uploading component with extreme features JS library.
-* Modernizing JavaScript execution envrionment.
-* Automatic generating the site navigation.
-* How to support OAuth?
+* Enable batch processing definitions ([Concept for supporting batch processing](https://presen.msyk.net/im-2109/projector/slide.html))
+* Output guaranteed features based on End-to-End Test results ([Documenting tests and feeding back to requirement specifications](https://presen.msyk.net/im-2309/projector/slide.html))
+* Integrate detection mechanisms to enhance security levels ([Examining measures to improve security](https://presen.msyk.net/im-2412/projector/slide.html))
+* Display a prominent on-screen message when debugging is active
+* Remove SHA-1-based authentication and use SHA-256 only. Also increase salt length to 16 bytes
+* Provide a method to transmit credentials in auto-generated REST APIs
+* Enable web services and microservices to be used as data sources
+* Support for navigator.userAgentData
+* Expand End-to-End Test coverage
+* Document search using LLMs and similar technologies
+* High-performance version of the file upload component
+* Modernize the JavaScript execution environment
+* Auto-generate site navigation
+* Broaden OAuth support
 
 ## Recently Completed Versions
+
+### Ver.15 (2026-05-10)
+
+* Added support for passkey authentication. Also provided a helper for creating passkey registration pages.
+* Added support for two-factor authentication with Authenticator. Also provided registration page creation support and customizable UI for code entry.
+* Added a prompt for AI-assisted coding that enables defining and editing related tables.
+* When a field that affects list sort order is modified, the list is now re-sorted immediately afterward.
+* Added a mechanism to provide Web APIs based on context definitions.
+* Uploaded file names can now be customized.
+* Methods can now be defined to be called before and after import, implemented via the AfterImport or BeforeImport interfaces.
+* Specifying data-im-format="markdown" now allows text content to be interpreted and rendered as Markdown.
+* To counter brute-force authentication attacks, added a feature that blocks communication from IP addresses with a certain number of authentication failures within a given time period. This is disabled by default.
+* Added the SameSite attribute of the authentication cookie and set to Strict.
+* Updated End-to-End Tests to run on WebDriverIO Ver.9, though some tests do not work at all on Ver.9, so a separate directory with a Ver.8 environment was also prepared.
 
 ### Ver.14(2025-06-16)
 
