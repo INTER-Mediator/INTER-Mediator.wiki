@@ -173,7 +173,7 @@ INTER-Mediator Directive Committee
 
 ## Recently Completed Versions
 
-### Ver.15 (2026-05-10)
+### Ver.15 (2026-05-24)
 
 * Added support for passkey authentication. Also provided a helper for creating passkey registration pages. ([Authentication with Passkey証](https://presen.msyk.net/im-2601/projector/slide.html))
 * Added support for two-factor authentication with Authenticator. Also provided registration page creation support and customizable UI for code entry. ([Two-factor Authentication with Authenticator](https://presen.msyk.net/im-2602/projector/slide.html))
