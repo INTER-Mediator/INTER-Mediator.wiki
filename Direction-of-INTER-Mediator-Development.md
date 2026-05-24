@@ -1,6 +1,6 @@
 (English is available following to Japanese.)
 
-# INTER-Mediatorの方向性（2026-05-10更新）
+# INTER-Mediatorの方向性（2026-05-24更新）
 
 INTER-Mediator Directive Committee
 
@@ -8,6 +8,7 @@ INTER-Mediator Directive Committee
 
 ### Ver.16以降の取り組み予定
 
+* JavaScriptライブラリのインストールをpnpmで行うなど、インストール周りを状況に合わせて再検討する
 * バッチ処理の定義をできるようにする（[バッチ処理に対応するための構想](https://presen.msyk.net/im-2109/projector/slide.html)）
 * End-to-End Testの結果から保証された機能を出力([テストのドキュメント化と要求仕様への還元](https://presen.msyk.net/im-2309/projector/slide.html))
 * セキュリティレベルを高めるための検知機能の組み込み([セキュリティを高める施策の検討](https://presen.msyk.net/im-2412/projector/slide.html))
@@ -25,7 +26,7 @@ INTER-Mediator Directive Committee
 
 ## 最近に終了しているバージョン
 
-### Ver.15(2026-05-10)
+### Ver.15(2026-05-24)
 
 * passkeyによる認証に対応。passkeyを登録するページの作成サポート機能も用意した。（[Passkeyによる認証](https://presen.msyk.net/im-2601/projector/slide.html)）
 * Authenticatorによる2要素認証に対応した。また、登録ページの作成サポートや、コード入力のUIのカスタマイズもできるようにした。（[Authenticatorによる二要素認証](https://presen.msyk.net/im-2602/projector/slide.html)）
@@ -154,6 +155,7 @@ INTER-Mediator Directive Committee
 
 ## Future Development Plans
 
+* Reconsider the installation process to suit the current situation, such as using pnpm for installing JavaScript libraries.
 * Enable batch processing definitions ([Concept for supporting batch processing](https://presen.msyk.net/im-2109/projector/slide.html))
 * Output guaranteed features based on End-to-End Test results ([Documenting tests and feeding back to requirement specifications](https://presen.msyk.net/im-2309/projector/slide.html))
 * Integrate detection mechanisms to enhance security levels ([Examining measures to improve security](https://presen.msyk.net/im-2412/projector/slide.html))
